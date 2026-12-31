@@ -988,7 +988,7 @@
                 </li>
                 <li class="flex items-start gap-2">
                   <span class="mt-0.5 w-5 h-5 rounded-full bg-hbr-oliveSoft text-hbr-olive text-[11px] font-bold flex items-center justify-center flex-shrink-0">2</span>
-                  <span><strong class="text-hbr-navy">A tu ritmo y sin juicios:</strong> exprésate con tus propias palabras y total libertad (~10 min o lo que desees).</span>
+                  <span><strong class="text-hbr-navy">A tu ritmo y sin juicios:</strong> exprésate escribiendo o hablando por micrófono, con total libertad (~10 min o lo que desees).</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <span class="mt-0.5 w-5 h-5 rounded-full bg-hbr-sand text-hbr-navy text-[11px] font-bold flex items-center justify-center flex-shrink-0">3</span>
@@ -1105,7 +1105,7 @@
               <div id="dify-info-banner" class="px-3.5 sm:px-4 py-2 bg-hbr-cream/90 border-b border-hbr-platinumLight/70 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-hbr-muted">
                 <div class="flex items-center gap-1.5">
                   <svg class="w-3.5 h-3.5 text-hbr-olive flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Escribe tu <strong class="text-hbr-navy">nombre y WhatsApp al iniciar</strong> para recibir tu devolución en video.</span>
+                  <span>Deja tu <strong class="text-hbr-navy">nombre y WhatsApp</strong> al iniciar y exprésate <strong class="text-hbr-teal">escribiendo o por micrófono</strong>.<span class="lg:hidden"> En celular, si no ves el micrófono, toca <strong>Pantalla completa</strong>.</span></span>
                 </div>
                 <button type="button" onclick="openContinuityModal()" class="text-[11px] font-semibold text-hbr-teal hover:text-hbr-navy underline underline-offset-2">
                   Uso y privacidad del chat
@@ -1129,13 +1129,13 @@
                   <p class="text-xs text-hbr-muted mt-1 max-w-xs">Conectando con el Asesor Virtual Gratuito del Instituto HBR.</p>
                 </div>
 
-                <!-- Iframe nativo oficial de Dify -->
+                <!-- Iframe nativo oficial de Dify con permisos completos de micrófono y audio en móvil y escritorio -->
                 <iframe
                   id="dify-native-iframe"
                   src="https://udify.app/chatbot/bnsByfqYzSAgf3ho"
                   title="Asesor Virtual Gratuito — Instituto HBR"
                   frameborder="0"
-                  allow="microphone; clipboard-write"
+                  allow="microphone *; autoplay *; clipboard-write *; fullscreen *"
                   onload="if (typeof window.hideDifyLoader === 'function') window.hideDifyLoader();"
                   class="relative z-0 block w-full h-full border-0"
                 ></iframe>
