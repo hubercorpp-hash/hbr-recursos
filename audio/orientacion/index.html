@@ -403,4 +403,2780 @@
         <a href="#santuario-chat" onclick="scrollToSection('santuario-chat', event)" class="hover:text-hbr-navy transition-colors py-0.5">Asesor Virtual</a>
         <button type="button" onclick="openAndScrollToBlind('blind-como-funciona')" class="hover:text-hbr-navy transition-colors py-0.5">Cómo Funciona</button>
         <button type="button" onclick="openAndScrollToBlind('blind-servicios')" class="hover:text-hbr-navy transition-colors py-0.5">Servicios HBR</button>
-        <button type="button" onclick="openAndScrollToBlind('blind-preguntas')" class="hover:text-hbr-navy
+        <button type="button" onclick="openAndScrollToBlind('blind-preguntas')" class="hover:text-hbr-navy transition-colors py-0.5">Preguntas</button>
+      </nav>
+    </div>
+
+    <!-- Pestaña discreta inferior para ocultar la barra superior cuando el usuario lo desee -->
+    <button
+      id="hbr-header-collapse-tab"
+      type="button"
+      onclick="toggleHeaderBar(false)"
+      class="absolute left-1/2 -translate-x-1/2 top-full inline-flex items-center gap-1 px-3 py-0.5 rounded-b-xl bg-hbr-cream/90 hover:bg-hbr-cream backdrop-blur-md border border-t-0 border-hbr-platinum/40 text-[10px] font-medium text-hbr-muted hover:text-hbr-navy shadow-sm transition-colors"
+      title="Ocultar barra superior"
+      aria-label="Ocultar barra superior"
+    >
+      <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+      <span>Ocultar menú</span>
+    </button>
+  </header>
+
+  <!-- Pestaña superior fija para volver a mostrar la barra cuando esté oculta -->
+  <button
+    id="hbr-header-show-tab"
+    type="button"
+    onclick="toggleHeaderBar(true)"
+    class="hidden fixed top-0 left-1/2 -translate-x-1/2 z-40 inline-flex items-center gap-1.5 px-4 py-1.5 rounded-b-2xl bg-hbr-cream/95 hover:bg-white backdrop-blur-lg border border-t-0 border-hbr-platinum/50 text-xs font-semibold text-hbr-navy shadow-md transition-all"
+    title="Mostrar barra de navegación y música"
+    aria-label="Mostrar barra de navegación y música"
+  >
+    <svg class="w-3.5 h-3.5 text-hbr-teal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    <span>Menú y música</span>
+  </button>
+
+  <!-- Espaciador dinámico que evita que la barra fija tape la parte superior -->
+  <div id="hbr-header-spacer" aria-hidden="true" class="transition-[height] duration-300" style="height: 82px;"></div>
+
+  <main id="inicio">
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN HERO: BIENVENIDA INSTITUCIONAL                                -->
+    <!-- ===================================================================== -->
+    <section class="relative pt-6 pb-8 sm:pt-10 sm:pb-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto text-center animate-fade-up">
+        <!-- Botón superior clicable de Consentimiento Informado -->
+        <a
+          href="https://drive.google.com/file/d/1G78lsc9Eqn78-sUS3GdkU5hojXXuWuQx/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-full bg-white/95 border border-hbr-platinumLight text-hbr-navy hover:bg-hbr-tealSoft hover:border-hbr-teal/40 hover:-translate-y-0.5 transition-all shadow-sm mb-5 group"
+        >
+          <svg class="w-4 h-4 text-hbr-teal flex-shrink-0 transition-transform group-hover:scale-110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+          <span class="text-[11px] sm:text-xs font-medium text-hbr-navy group-hover:text-hbr-teal transition-colors">
+            Al usar esta aplicación aceptas los términos de uso y tratamiento de datos · <strong class="font-semibold underline underline-offset-2">Ver consentimiento informado →</strong>
+          </span>
+        </a>
+
+        <!-- Título principal -->
+        <h1 class="text-3xl sm:text-5xl lg:text-[3.25rem] font-bold text-hbr-navy tracking-tight leading-[1.14] mb-4">
+          Hablemos de lo que estás viviendo y
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-hbr-navy via-hbr-teal to-hbr-olive">
+            da tu primer paso
+          </span>
+        </h1>
+
+        <!-- Subtítulo oficial con identidad completa -->
+        <p class="max-w-3xl mx-auto text-sm sm:text-base lg:text-lg text-hbr-muted leading-relaxed mb-4">
+          Bienvenid@ a la <strong class="text-hbr-navy font-semibold">Entrevista de Orientación Psicológica Gratuita</strong> del
+          <strong class="text-hbr-navy font-semibold">Instituto HBR — Instituto de Formación Psicológica y Desarrollo Humano, Humanos Renaciendo.</strong>
+          Conversa con calma y sin juicios con nuestro <strong class="text-hbr-navy font-semibold">Asesor Virtual Gratuito</strong>. Luego, <strong class="text-hbr-navy font-semibold">el psicólogo Huber Córdoba</strong> revisará personalmente tu caso y te enviará a tu WhatsApp una <strong class="text-hbr-teal font-semibold">devolución en video</strong> grabada especialmente para ti, junto con recursos prácticos iniciales.
+        </p>
+
+        <!-- Lema institucional oficial en dos renglones exactos -->
+        <div class="inline-block px-5 py-2.5 rounded-2xl bg-white/75 border border-hbr-platinumLight/80 shadow-sm mb-7">
+          <p class="text-xs sm:text-sm font-semibold text-hbr-navy leading-snug">
+            Psicología para la gente en movimiento
+          </p>
+          <p class="text-xs sm:text-sm italic text-hbr-teal font-medium leading-snug">
+            Porque estar juntos es la forma de transitar el crecimiento
+          </p>
+        </div>
+
+        <!-- Botones principales de acceso a las dos experiencias protagonistas -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-8">
+          <a
+            href="#santuario-chat"
+            onclick="scrollToSection('santuario-chat', event)"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl bg-gradient-to-r from-hbr-navy to-hbr-teal text-white font-semibold text-sm sm:text-base shadow-sanctuary hover:opacity-95 hover:-translate-y-0.5 transition-all"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            Comenzar mi entrevista gratuita
+          </a>
+
+          <a
+            href="#respiracion-hbr"
+            onclick="scrollToSection('respiracion-hbr', event)"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white border border-hbr-platinumLight text-hbr-navy font-medium text-sm sm:text-base hover:bg-hbr-oliveSoft hover:border-hbr-olive/40 transition-all shadow-sm"
+          >
+            <svg class="w-5 h-5 text-hbr-olive" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 8v4l2.5 2.5"></path>
+            </svg>
+            Hacer Pausa Guiada (3 min)
+          </a>
+        </div>
+
+        <!-- Indicadores rápidos de confianza -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-3 max-w-4xl mx-auto text-left">
+          <div class="p-3 rounded-2xl bg-white/85 border border-hbr-platinumLight/70 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-xl bg-hbr-tealSoft text-hbr-teal flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-hbr-navy leading-tight">Confidencialidad</p>
+              <p class="text-[11px] text-hbr-muted">Ley 1581 y Ley 1090</p>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-white/85 border border-hbr-platinumLight/70 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-xl bg-hbr-oliveSoft text-hbr-olive flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-hbr-navy leading-tight">Revisión Humana</p>
+              <p class="text-[11px] text-hbr-muted">Equipo humano HBR</p>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-white/85 border border-hbr-platinumLight/70 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-xl bg-hbr-sand text-hbr-navy flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-hbr-navy leading-tight">Devolución en Video</p>
+              <p class="text-[11px] text-hbr-muted">Personalizada por WhatsApp</p>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-white/85 border border-hbr-platinumLight/70 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-xl bg-hbr-platinumLight/70 text-hbr-navy flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-hbr-navy leading-tight">A Tu Propio Ritmo</p>
+              <p class="text-[11px] text-hbr-muted">~10 min · Libre y sin costo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- PROTAGONISTA 1: MINIAPLICACIÓN INTERACTIVA «PAUSA GUIADA»             -->
+    <!-- ===================================================================== -->
+    <section id="respiracion-hbr" class="py-6 sm:py-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="rounded-[2rem] bg-gradient-to-br from-white via-hbr-cream/90 to-hbr-tealSoft/40 border border-hbr-platinumLight/90 shadow-sanctuary overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+
+            <!-- Columna Visual: Escenario del Acompañante Humano + Espiral HBR -->
+            <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col items-center justify-center relative bg-gradient-to-b from-hbr-tealSoft/35 via-transparent to-hbr-oliveSoft/25">
+              <!-- Etiqueta discreta superior -->
+              <div class="w-full flex items-center justify-between text-xs mb-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/85 border border-hbr-platinumLight text-hbr-teal font-semibold tracking-wide uppercase text-[11px]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-hbr-teal"></span>
+                  PAUSA GUIADA
+                </span>
+                <span id="breath-clock-badge" class="px-3 py-1 rounded-full bg-white/85 border border-hbr-platinumLight text-hbr-navy font-semibold tabular-nums text-[11px]">
+                  03:00
+                </span>
+              </div>
+
+              <!-- Escenario SVG interactivo (mouse + touch + click + Google Sites) -->
+              <div
+                id="breath-stage"
+                class="breath-stage relative w-full max-w-[330px] sm:max-w-[360px] aspect-square flex items-center justify-center cursor-pointer"
+                role="img"
+                aria-label="Acompañante visual de respiración Pausa Guiada HBR. Toca o mueve el cursor sobre él para interactuar."
+              >
+                <svg id="breath-companion-svg" viewBox="0 0 320 320" class="w-full h-full overflow-visible" fill="none">
+                  <defs>
+                    <radialGradient id="hbrGlowBg" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#1E737D" stop-opacity="0.22" />
+                      <stop offset="65%" stop-color="#6E8159" stop-opacity="0.10" />
+                      <stop offset="100%" stop-color="#FAF8F3" stop-opacity="0" />
+                    </radialGradient>
+                    <radialGradient id="hbrLungGlow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#A7E0E4" stop-opacity="0.95" />
+                      <stop offset="60%" stop-color="#1E737D" stop-opacity="0.35" />
+                      <stop offset="100%" stop-color="#1E737D" stop-opacity="0" />
+                    </radialGradient>
+                    <linearGradient id="hbrTunicGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#164270" />
+                      <stop offset="55%" stop-color="#1E737D" />
+                      <stop offset="100%" stop-color="#288993" />
+                    </linearGradient>
+                    <linearGradient id="hbrSkinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#F8DFCE" />
+                      <stop offset="100%" stop-color="#ECC6AE" />
+                    </linearGradient>
+                    <linearGradient id="hbrRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#0B2C52" />
+                      <stop offset="50%" stop-color="#1E737D" />
+                      <stop offset="100%" stop-color="#6E8159" />
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Aura externa suave -->
+                  <g id="breath-aura-outer">
+                    <circle cx="160" cy="160" r="134" fill="url(#hbrGlowBg)" />
+                  </g>
+
+                  <!-- Aura expansiva al exhalar -->
+                  <g id="breath-exhale-aura" opacity="0">
+                    <circle cx="160" cy="164" r="102" stroke="#1E737D" stroke-width="2.5" stroke-opacity="0.55" fill="#E3F1F2" fill-opacity="0.16" />
+                  </g>
+
+                  <!-- Aura interna -->
+                  <g id="breath-aura-inner">
+                    <circle cx="160" cy="160" r="106" fill="#FFFFFF" fill-opacity="0.72" stroke="#E5EBEF" stroke-width="1.5" />
+                  </g>
+
+                  <!-- Espiral institucional HBR integrada en el fondo -->
+                  <g id="breath-logo-spiral" opacity="0.16">
+                    <path d="M160 160 C160 124, 198 114, 214 146 C232 184, 192 228, 148 222 C96 216, 76 160, 96 112 C118 58, 192 48, 240 88" stroke="#0B2C52" stroke-width="4" stroke-linecap="round" />
+                    <path d="M160 160 C160 188, 124 196, 112 168 C98 134, 134 96, 174 102 C218 108, 234 158, 214 202" stroke="#1E737D" stroke-width="3.2" stroke-linecap="round" />
+                  </g>
+
+                  <!-- Anillo circular de progreso sincronizado -->
+                  <circle cx="160" cy="160" r="144" stroke="#E5EBEF" stroke-width="4.5" fill="none" />
+                  <circle
+                    id="breath-progress-ring"
+                    cx="160"
+                    cy="160"
+                    r="144"
+                    stroke="url(#hbrRingGrad)"
+                    stroke-width="5.5"
+                    stroke-linecap="round"
+                    fill="none"
+                    stroke-dasharray="904.78"
+                    stroke-dashoffset="904.78"
+                    transform="rotate(-90 160 160)"
+                  />
+
+                  <!-- Ondas sutiles de aire al inhalar y exhalar -->
+                  <g id="breath-wave-in" opacity="0">
+                    <path d="M104 118 C118 126, 130 132, 142 134" stroke="#1E737D" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5" />
+                    <path d="M216 118 C202 126, 190 132, 178 134" stroke="#1E737D" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5" />
+                  </g>
+                  <g id="breath-wave-out" opacity="0">
+                    <path d="M144 138 C126 146, 108 150, 90 144" stroke="#6E8159" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5" />
+                    <path d="M176 138 C194 146, 212 150, 230 144" stroke="#6E8159" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5" />
+                  </g>
+
+                  <!-- Sombra suave en la base -->
+                  <ellipse cx="160" cy="252" rx="64" ry="11" fill="#0B2C52" fill-opacity="0.09" />
+
+                  <!-- PERSONAJE ACOMPAÑANTE HBR -->
+                  <g id="figure-root">
+                    <!-- Piernas cruzadas / base serena -->
+                    <path d="M102 246 C106 226, 134 224, 160 228 C186 224, 214 226, 218 246 C218 253, 192 256, 160 256 C128 256, 102 253, 102 246 Z" fill="#0B2C52" />
+                    <path d="M114 244 C132 237, 188 237, 206 244" stroke="#8FA0B0" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45" />
+
+                    <!-- Torso, pecho y hombros (se expande con la inspiración) -->
+                    <g id="figure-torso-group">
+                      <!-- Túnica / suéter cálido HBR -->
+                      <path d="M122 232 C118 196, 123 166, 139 156 C146 152, 174 152, 181 156 C197 166, 202 196, 198 232 C184 238, 136 238, 122 232 Z" fill="url(#hbrTunicGrad)" />
+                      <!-- Detalle cuello orgánico -->
+                      <path d="M144 155 C152 166, 168 166, 176 155" stroke="#E3F1F2" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8" />
+
+                      <!-- Núcleo luminoso pulmonar -->
+                      <g id="figure-lungs-group" opacity="0.72">
+                        <ellipse cx="160" cy="190" rx="24" ry="18" fill="url(#hbrLungGlow)" />
+                        <path d="M160 176 C152 178, 146 186, 149 194 C151 200, 158 202, 160 198 C162 202, 169 200, 171 194 C174 186, 168 178, 160 176 Z" fill="#FFFFFF" fill-opacity="0.42" />
+                      </g>
+
+                      <!-- Brazo izquierdo (pivote hombro ~ 134, 166) -->
+                      <g id="figure-arm-left">
+                        <path d="M135 162 C116 176, 108 198, 114 218 C117 227, 128 228, 134 221 C131 206, 135 190, 142 176" fill="#164270" />
+                        <g id="figure-hand-left">
+                          <circle cx="123" cy="222" r="8.5" fill="url(#hbrSkinGrad)" />
+                        </g>
+                      </g>
+
+                      <!-- Brazo derecho (pivote hombro ~ 186, 166) -->
+                      <g id="figure-arm-right">
+                        <path d="M185 162 C204 176, 212 198, 206 218 C203 227, 192 228, 186 221 C189 206, 185 190, 178 176" fill="#164270" />
+                        <g id="figure-hand-right">
+                          <circle cx="197" cy="222" r="8.5" fill="url(#hbrSkinGrad)" />
+                        </g>
+                      </g>
+                    </g>
+
+                    <!-- Cabeza y expresiones faciales (pivote cuello ~ 160, 150) -->
+                    <g id="figure-head-group">
+                      <!-- Cuello -->
+                      <rect x="151" y="138" width="18" height="20" rx="8" fill="#E6BCA2" />
+                      <!-- Cabello posterior -->
+                      <path d="M126 112 C126 84, 194 84, 194 112 C196 124, 191 134, 185 138 L135 138 C129 134, 124 124, 126 112 Z" fill="#0B2C52" />
+                      <!-- Orejas -->
+                      <circle cx="131" cy="116" r="6" fill="url(#hbrSkinGrad)" />
+                      <circle cx="189" cy="116" r="6" fill="url(#hbrSkinGrad)" />
+                      <!-- Rostro -->
+                      <ellipse cx="160" cy="114" rx="28" ry="30" fill="url(#hbrSkinGrad)" />
+                      <!-- Flequillo / cabello frontal suave -->
+                      <path d="M132 106 C135 84, 185 84, 188 106 C178 96, 168 94, 156 98 C146 101, 138 101, 132 106 Z" fill="#0B2C52" />
+
+                      <!-- Rasgos faciales dinámicos -->
+                      <g id="figure-face-features">
+                        <!-- Rubor en mejillas -->
+                        <ellipse id="face-cheek-left" cx="143" cy="121" rx="6" ry="3.5" fill="#E08E79" opacity="0.32" />
+                        <ellipse id="face-cheek-right" cx="177" cy="121" rx="6" ry="3.5" fill="#E08E79" opacity="0.32" />
+
+                        <!-- Ojos cerrados serenos (respiración / reposo calmo) -->
+                        <g id="face-eyes-closed" opacity="1">
+                          <path d="M143 113 Q148 117 153 113" stroke="#0B2C52" stroke-width="2.2" stroke-linecap="round" fill="none" />
+                          <path d="M167 113 Q172 117 177 113" stroke="#0B2C52" stroke-width="2.2" stroke-linecap="round" fill="none" />
+                        </g>
+
+                        <!-- Ojos abiertos curiosos (siguen el puntero del mouse o dedo) -->
+                        <g id="face-eyes-open" opacity="0">
+                          <ellipse cx="148" cy="112" rx="4.8" ry="5.2" fill="#FFFFFF" />
+                          <ellipse cx="172" cy="112" rx="4.8" ry="5.2" fill="#FFFFFF" />
+                          <g id="figure-pupils">
+                            <circle cx="148" cy="112" r="2.7" fill="#0B2C52" />
+                            <circle cx="149.2" cy="110.7" r="1" fill="#FFFFFF" />
+                            <circle cx="172" cy="112" r="2.7" fill="#0B2C52" />
+                            <circle cx="173.2" cy="110.7" r="1" fill="#FFFFFF" />
+                          </g>
+                        </g>
+
+                        <!-- Ojos en arcos felices (risa tierna) -->
+                        <g id="face-eyes-happy" opacity="0">
+                          <path d="M142 114 Q148 107 154 114" stroke="#0B2C52" stroke-width="2.5" stroke-linecap="round" fill="none" />
+                          <path d="M166 114 Q172 107 178 114" stroke="#0B2C52" stroke-width="2.5" stroke-linecap="round" fill="none" />
+                        </g>
+
+                        <!-- Boca serena / sonrisa suave -->
+                        <path id="face-mouth-calm" d="M153 126 Q160 131 167 126" stroke="#8C4E3C" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="1" />
+
+                        <!-- Boca abierta riendo tiernamente -->
+                        <g id="face-mouth-laugh" opacity="0">
+                          <path d="M151 124 Q160 136 169 124 Z" fill="#C46A5B" stroke="#8C4E3C" stroke-width="1.6" stroke-linejoin="round" />
+                          <path d="M155 129 Q160 133 165 129" stroke="#F6B8AA" stroke-width="1.8" stroke-linecap="round" fill="none" />
+                        </g>
+                      </g>
+                    </g>
+
+                    <!-- Destellos y corazoncito tierno durante la risa -->
+                    <g id="figure-laugh-sparkles" opacity="0">
+                      <path d="M206 94 C206 90, 211 89, 213 93 C215 89, 220 90, 220 94 C220 98, 213 102, 213 102 C213 102, 206 98, 206 94 Z" fill="#C89274" />
+                      <path d="M106 96 L108 101 L113 103 L108 105 L106 110 L104 105 L99 103 L104 101 Z" fill="#1E737D" />
+                      <circle cx="222" cy="114" r="2.6" fill="#6E8159" />
+                      <circle cx="100" cy="122" r="2.2" fill="#C89274" />
+                    </g>
+                  </g>
+                </svg>
+
+                <!-- Botón interactivo en la base del escenario: «Respira conmigo» -->
+                <button
+                  id="breath-pill-btn"
+                  type="button"
+                  onclick="triggerCharacterGentleLaugh(event)"
+                  class="absolute bottom-2 left-1/2 -translate-x-1/2 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/95 hover:bg-hbr-tealSoft border border-hbr-teal/35 text-hbr-navy text-xs sm:text-sm font-semibold shadow-soft-card hover:scale-[1.03] active:scale-[0.98] transition-all whitespace-nowrap"
+                  title="Toca para saludar a tu acompañante"
+                >
+                  <span id="breath-pill-dot" class="w-2 h-2 rounded-full bg-hbr-teal"></span>
+                  <span id="breath-pill-text">Respira conmigo</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Columna Derecha: Guía, Indicaciones Grandes, Controles y Cierre -->
+            <div class="lg:col-span-6 p-6 sm:p-8 lg:p-10 flex flex-col justify-center">
+              <!-- Encabezado cálido -->
+              <div class="mb-4">
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span id="breath-moment-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-hbr-oliveSoft text-hbr-olive text-xs font-semibold">
+                    Preparación breve · 3 minutos
+                  </span>
+                  <span id="breath-phase-counter" class="hidden inline-flex items-center gap-1 px-3 py-1 rounded-full bg-hbr-navy text-white text-xs font-bold tabular-nums">
+                    Inhala · 4s
+                  </span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-bold text-hbr-navy tracking-tight leading-tight">
+                  Detente unos segundos y llega presente a la sesión
+                </h2>
+              </div>
+
+              <!-- Panel Activo de Guía (se oculta solo al mostrar el cierre final) -->
+              <div id="breath-active-panel">
+                <!-- Frase cálida y discreta -->
+                <p id="breath-warm-phrase" class="breath-phrase-fade text-sm sm:text-base italic font-medium text-hbr-teal mb-3">
+                  «Llega a tu ritmo»
+                </p>
+
+                <!-- Tarjeta de indicaciones GRANDE, clara y muy legible -->
+                <div class="p-4 sm:p-5 rounded-2xl bg-white/95 border-2 border-hbr-teal/25 shadow-soft-card min-h-[96px] sm:min-h-[108px] flex items-center mb-5">
+                  <p id="breath-instruction-text" class="text-base sm:text-lg lg:text-xl font-semibold text-hbr-navy leading-snug">
+                    Acomoda tu postura, suelta los hombros y elige si deseas una pausa guiada antes de iniciar tu conversación.
+                  </p>
+                </div>
+
+                <!-- Selector de ritmo (4-6 suave o 4-8 profundo) -->
+                <div id="breath-rhythm-row" class="flex flex-wrap items-center gap-2 mb-4">
+                  <span class="text-xs font-semibold text-hbr-muted mr-1">Ritmo:</span>
+                  <button
+                    type="button"
+                    id="rhythm-btn-46"
+                    onclick="setBreathRhythm('4-6')"
+                    class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-hbr-navy text-white border border-hbr-navy shadow-sm transition-all"
+                  >
+                    Suave · 4–6
+                  </button>
+                  <button
+                    type="button"
+                    id="rhythm-btn-48"
+                    onclick="setBreathRhythm('4-8')"
+                    class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-hbr-navy border border-hbr-platinumLight hover:bg-hbr-tealSoft transition-all"
+                  >
+                    Profundo · 4–8
+                  </button>
+                  <span class="text-[11px] text-hbr-muted ml-auto hidden sm:inline">Exhalación prolongada sin apneas</span>
+                </div>
+
+                <!-- Controles principales limpios y discretos -->
+                <div class="flex flex-wrap items-center gap-2.5 mb-4">
+                  <button
+                    id="breath-primary-btn"
+                    type="button"
+                    onclick="handleBreathPrimaryAction()"
+                    class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-hbr-navy to-hbr-teal text-white text-sm font-semibold shadow-sm hover:opacity-95 transition-all"
+                  >
+                    <svg id="breath-primary-icon-play" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <svg id="breath-primary-icon-pause" class="hidden w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                    <span id="breath-primary-label">Iniciar pausa (3 min)</span>
+                  </button>
+
+                  <button
+                    id="breath-sound-btn"
+                    type="button"
+                    onclick="toggleBreathSound()"
+                    class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-2xl bg-white border border-hbr-platinumLight text-hbr-navy text-xs sm:text-sm font-medium hover:bg-hbr-tealSoft transition-all"
+                    aria-pressed="false"
+                  >
+                    <svg class="w-4 h-4 text-hbr-teal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <path id="breath-sound-waves" class="hidden" d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                      <line id="breath-sound-mute-x" x1="23" y1="9" x2="17" y2="15"></line>
+                    </svg>
+                    <span id="breath-sound-label">Sonido: Off</span>
+                  </button>
+
+                  <button
+                    id="breath-free-btn"
+                    type="button"
+                    onclick="toggleFreeBreathingMode()"
+                    class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-2xl bg-hbr-oliveSoft/80 border border-hbr-olive/30 text-hbr-navy text-xs sm:text-sm font-medium hover:bg-hbr-olive hover:text-white transition-all"
+                  >
+                    <span id="breath-free-label">Respira a tu ritmo</span>
+                  </button>
+
+                  <button
+                    id="breath-reset-btn"
+                    type="button"
+                    onclick="resetPausaGuiada()"
+                    class="hidden inline-flex items-center justify-center px-3.5 py-3 rounded-2xl bg-hbr-sand text-hbr-navy text-xs font-medium hover:bg-hbr-sepia transition-all"
+                  >
+                    Reiniciar
+                  </button>
+                </div>
+
+                <!-- Enlace amable para ir directo a la sesión en cualquier momento -->
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-hbr-platinumLight/70">
+                  <p class="text-xs text-hbr-muted">
+                    Una invitación amable, nunca una obligación.
+                  </p>
+                  <button
+                    type="button"
+                    onclick="goToChatSession()"
+                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-hbr-teal hover:text-hbr-navy transition-colors"
+                  >
+                    Ir a mi sesión →
+                  </button>
+                </div>
+              </div>
+
+              <!-- Panel de Cierre Breve y Significativo (aparece al completar los 3 minutos) -->
+              <div id="breath-closing-panel" class="hidden p-5 sm:p-6 rounded-3xl bg-white/95 border border-hbr-teal/30 shadow-soft-card">
+                <p class="text-xs font-semibold uppercase tracking-wider text-hbr-olive mb-1">Cierre de tu pausa</p>
+                <h3 class="text-lg sm:text-xl font-bold text-hbr-navy mb-3">
+                  ¿Cómo se siente tu cuerpo ahora?
+                </h3>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-4">
+                  <button type="button" onclick="selectClosingFeeling(this, 'calmo')" class="closing-feeling-btn px-4 py-3 rounded-2xl border border-hbr-platinumLight bg-hbr-cream/70 text-hbr-navy text-xs sm:text-sm font-medium hover:bg-hbr-tealSoft hover:border-hbr-teal/40 transition-all">
+                    Más calmado
+                  </button>
+                  <button type="button" onclick="selectClosingFeeling(this, 'igual')" class="closing-feeling-btn px-4 py-3 rounded-2xl border border-hbr-platinumLight bg-hbr-cream/70 text-hbr-navy text-xs sm:text-sm font-medium hover:bg-hbr-tealSoft hover:border-hbr-teal/40 transition-all">
+                    Igual que antes
+                  </button>
+                  <button type="button" onclick="selectClosingFeeling(this, 'tenso')" class="closing-feeling-btn px-4 py-3 rounded-2xl border border-hbr-platinumLight bg-hbr-cream/70 text-hbr-navy text-xs sm:text-sm font-medium hover:bg-hbr-tealSoft hover:border-hbr-teal/40 transition-all">
+                    Todavía un poco tenso
+                  </button>
+                </div>
+
+                <div id="breath-closing-affirmation" class="hidden mb-4 p-3.5 rounded-2xl bg-hbr-tealSoft/60 border border-hbr-teal/20">
+                  <p class="text-sm sm:text-base font-semibold text-hbr-navy">
+                    Ya estás aquí. Puedes comenzar a tu ritmo.
+                  </p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3">
+                  <button
+                    type="button"
+                    onclick="goToChatSession()"
+                    class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-gradient-to-r from-hbr-navy to-hbr-teal text-white text-sm font-semibold shadow-sm hover:opacity-95 transition-all"
+                  >
+                    Estoy listo para iniciar mi sesión →
+                  </button>
+                  <button
+                    type="button"
+                    onclick="resetPausaGuiada()"
+                    class="px-4 py-3 rounded-2xl bg-hbr-sand text-hbr-navy text-xs font-medium hover:bg-hbr-sepia transition-all"
+                  >
+                    Repetir pausa
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- PROTAGONISTA 2: CHATBOT AMPLIADO (ASESOR VIRTUAL GRATUITO HBR)        -->
+    <!-- ===================================================================== -->
+    <section id="santuario-chat" class="py-8 sm:py-12 px-3 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <!-- Encabezado compacto de sección -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-5 px-1">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-widest text-hbr-teal">Espacio de Escucha Activa</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-hbr-navy mt-0.5">
+              Asesor Virtual Gratuito HBR
+            </h2>
+            <p class="text-sm text-hbr-muted mt-1 max-w-3xl">
+              Busca un lugar tranquilo. Esta entrevista toma en promedio <strong>10 minutos — o el tiempo que tú desees</strong> — y permite que <strong>nuestro equipo humano</strong> prepare una devolución cálida y personalizada para ti.
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="openContinuityModal()"
+            class="self-start md:self-auto inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-hbr-platinumLight text-xs font-medium text-hbr-navy hover:bg-hbr-tealSoft transition-all shadow-sm whitespace-nowrap"
+          >
+            <svg class="w-4 h-4 text-hbr-teal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            Continuidad y privacidad
+          </button>
+        </div>
+
+        <!-- Grid Inteligente:
+             - En móvil (< lg): 1) «Para vivir mejor este momento» -> 2) Chatbot -> 3) «Marco Ético»
+             - En escritorio (>= lg): Izquierda sticky (3 cols: ambas tarjetas) | Derecha protagonista (9 cols: chatbot amplio) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-start">
+
+          <!-- Tarjeta 1 de guía (PRIMERO en móvil, arriba-izquierda en escritorio) -->
+          <div class="order-1 lg:col-span-3 lg:col-start-1 lg:row-start-1">
+            <div class="p-4 sm:p-5 rounded-3xl bg-white/95 border border-hbr-platinumLight shadow-soft-card">
+              <div class="flex items-center gap-2.5 mb-3">
+                <div class="w-8 h-8 rounded-xl bg-hbr-navy text-white flex items-center justify-center flex-shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                </div>
+                <h3 class="text-sm sm:text-base font-bold text-hbr-navy leading-snug">Para vivir mejor este momento</h3>
+              </div>
+              <ul class="space-y-3 text-xs sm:text-[13px] text-hbr-muted leading-relaxed">
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 w-5 h-5 rounded-full bg-hbr-tealSoft text-hbr-teal text-[11px] font-bold flex items-center justify-center flex-shrink-0">1</span>
+                  <span><strong class="text-hbr-navy">Deja tu nombre y WhatsApp al iniciar:</strong> es indispensable para enviarte tu devolución en video y recursos iniciales.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 w-5 h-5 rounded-full bg-hbr-oliveSoft text-hbr-olive text-[11px] font-bold flex items-center justify-center flex-shrink-0">2</span>
+                  <span><strong class="text-hbr-navy">A tu ritmo y sin juicios:</strong> exprésate con tus propias palabras y total libertad (~10 min o lo que desees).</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="mt-0.5 w-5 h-5 rounded-full bg-hbr-sand text-hbr-navy text-[11px] font-bold flex items-center justify-center flex-shrink-0">3</span>
+                  <span><strong class="text-hbr-navy">Revisión humana real:</strong> nuestro equipo humano revisa personalmente tu caso y te envía tu video por WhatsApp.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- CONTENEDOR PRINCIPAL DEL CHATBOT (2do en móvil, 9 columnas protagonistas en escritorio) -->
+          <div id="dify-wrapper" class="order-2 lg:col-span-9 lg:col-start-4 lg:row-start-1 lg:row-span-2 px-1 sm:px-0">
+            <!-- Guía sutil móvil para scroll -->
+            <div class="flex lg:hidden items-center justify-between gap-2 mb-1.5 px-2 text-[11px] text-hbr-muted">
+              <span class="inline-flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-hbr-teal"></span>
+                Desliza por los bordes para recorrer la página
+              </span>
+              <a href="#accesos-hbr" onclick="scrollToSection('accesos-hbr', event)" class="font-semibold text-hbr-teal underline underline-offset-2 whitespace-nowrap">
+                Ver servicios ↓
+              </a>
+            </div>
+
+            <!-- Marco único del chatbot (cambia entre Normal y Enfoque sin recargar el iframe) -->
+            <div id="dify-card-container" class="rounded-3xl bg-white border border-hbr-platinumLight/90 shadow-sanctuary overflow-hidden flex flex-col">
+
+              <!-- Barra superior compacta con los 3 modos claros: Normal | Enfoque | Pantalla completa -->
+              <div id="dify-card-header" class="px-3 sm:px-4 py-2.5 sm:py-3 bg-gradient-to-r from-hbr-navy via-hbr-navyLight to-hbr-teal text-white flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 flex items-center justify-center p-1.5 flex-shrink-0">
+                    <svg viewBox="0 0 120 120" class="w-full h-full" fill="none">
+                      <path d="M60 60 C60 44, 78 40, 86 54 C95 70, 78 92, 58 90 C34 88, 24 62, 34 40 C44 16, 78 12, 98 30" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" />
+                      <path d="M60 60 C60 74, 42 78, 35 64 C27 48, 44 28, 64 30 C86 32, 96 56, 86 78" stroke="#A7E0E4" stroke-width="6" stroke-linecap="round" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-1.5">
+                      <h3 class="text-xs sm:text-sm font-semibold tracking-tight truncate">Asesor Virtual Gratuito · HBR</h3>
+                      <span class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium bg-emerald-400/20 text-emerald-100 border border-emerald-300/30 whitespace-nowrap">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse"></span>
+                        24/7
+                      </span>
+                    </div>
+                    <p id="dify-header-subtitle" class="hidden sm:block text-[11px] text-white/80 truncate">
+                      Revisado personalmente por nuestro equipo humano
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Controles de modalidad + música rápida en modo Enfoque -->
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <!-- Música rápida visible en modo Enfoque -->
+                  <button
+                    id="chat-focus-music-btn"
+                    type="button"
+                    onclick="toggleMusic()"
+                    class="hidden items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-medium bg-white/15 hover:bg-white/25 border border-white/20 text-white transition-all"
+                    title="Activar o pausar música ambiental"
+                  >
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                    <span id="chat-focus-music-label">Música</span>
+                  </button>
+
+                  <!-- Botón Modo Normal / Enfoque (sin recargar la conversación) -->
+                  <div class="inline-flex items-center p-0.5 rounded-xl bg-black/20 border border-white/15">
+                    <button
+                      id="mode-btn-normal"
+                      type="button"
+                      onclick="setChatMode('normal')"
+                      class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-white text-hbr-navy transition-all"
+                      title="Ver el chat integrado en la página"
+                    >
+                      Normal
+                    </button>
+                    <button
+                      id="mode-btn-focus"
+                      type="button"
+                      onclick="setChatMode('focus')"
+                      class="px-2.5 py-1 rounded-lg text-[11px] font-medium text-white/90 hover:text-white transition-all"
+                      title="Ampliar el chat a toda la pantalla dentro de esta misma página sin perder tu conversación"
+                    >
+                      Enfoque
+                    </button>
+                  </div>
+
+                  <!-- Botón Pantalla completa -> Aplicación directa del asesor en pestaña independiente -->
+                  <a
+                    href="https://udify.app/chat/bnsByfqYzSAgf3ho"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-medium bg-white/12 hover:bg-white/25 border border-white/25 text-white transition-all whitespace-nowrap"
+                    title="Abrir la aplicación completa del Asesor Virtual en una pestaña independiente"
+                  >
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    <span>Pantalla completa</span>
+                  </a>
+
+                  <!-- Botón Volver visible solo cuando está en Modo Enfoque -->
+                  <button
+                    id="chat-focus-exit-btn"
+                    type="button"
+                    onclick="setChatMode('normal')"
+                    class="hidden items-center gap-1 px-2.5 py-1.5 rounded-xl text-[11px] font-semibold bg-white text-hbr-navy hover:bg-hbr-cream transition-all"
+                  >
+                    ✕ Volver
+                  </button>
+                </div>
+              </div>
+
+              <!-- Franja informativa breve (se oculta en Enfoque y cuando sale el teclado móvil) -->
+              <div id="dify-info-banner" class="px-3.5 sm:px-4 py-2 bg-hbr-cream/90 border-b border-hbr-platinumLight/70 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-hbr-muted">
+                <div class="flex items-center gap-1.5">
+                  <svg class="w-3.5 h-3.5 text-hbr-olive flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Escribe tu <strong class="text-hbr-navy">nombre y WhatsApp al iniciar</strong> para recibir tu devolución en video.</span>
+                </div>
+                <button type="button" onclick="openContinuityModal()" class="text-[11px] font-semibold text-hbr-teal hover:text-hbr-navy underline underline-offset-2">
+                  Uso y privacidad del chat
+                </button>
+              </div>
+
+              <!-- ÁREA NATIVA DEL CHATBOT DE DIFY -->
+              <div id="dify-iframe-box" class="relative w-full bg-gradient-to-b from-hbr-cream/40 to-white">
+                <!-- Capa serena de carga -->
+                <div id="dify-loading-overlay" class="absolute inset-0 z-10 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-hbr-cream/95 to-white transition-opacity duration-500">
+                  <div class="relative w-16 h-16 mb-3 flex items-center justify-center">
+                    <div class="absolute inset-0 rounded-full bg-hbr-teal/15 animate-breathe"></div>
+                    <div class="relative w-14 h-14 rounded-full bg-white shadow-sm border border-hbr-platinumLight flex items-center justify-center p-2">
+                      <svg viewBox="0 0 120 120" class="w-full h-full animate-spin-slow" fill="none">
+                        <path d="M60 60 C60 44, 78 40, 86 54 C95 70, 78 92, 58 90 C34 88, 24 62, 34 40 C44 16, 78 12, 98 30" stroke="#0B2C52" stroke-width="6.5" stroke-linecap="round" />
+                        <path d="M60 60 C60 74, 42 78, 35 64 C27 48, 44 28, 64 30 C86 32, 96 56, 86 78" stroke="#1E737D" stroke-width="6" stroke-linecap="round" />
+                      </svg>
+                    </div>
+                  </div>
+                  <p class="text-sm font-semibold text-hbr-navy">Preparando tu espacio de escucha...</p>
+                  <p class="text-xs text-hbr-muted mt-1 max-w-xs">Conectando con el Asesor Virtual Gratuito del Instituto HBR.</p>
+                </div>
+
+                <!-- Iframe nativo oficial de Dify -->
+                <iframe
+                  id="dify-native-iframe"
+                  src="https://udify.app/chatbot/bnsByfqYzSAgf3ho"
+                  title="Asesor Virtual Gratuito — Instituto HBR"
+                  frameborder="0"
+                  allow="microphone; clipboard-write"
+                  onload="if (typeof window.hideDifyLoader === 'function') window.hideDifyLoader();"
+                  class="relative z-0 block w-full h-full border-0"
+                ></iframe>
+              </div>
+            </div>
+
+            <!-- Barra rápida de navegación móvil debajo del chat -->
+            <div class="flex lg:hidden items-center justify-between gap-2 mt-2.5 px-1">
+              <a
+                href="#respiracion-hbr"
+                onclick="scrollToSection('respiracion-hbr', event)"
+                class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white border border-hbr-platinumLight text-xs font-medium text-hbr-navy shadow-sm"
+              >
+                ↑ Pausa Guiada
+              </a>
+              <a
+                href="#accesos-hbr"
+                onclick="scrollToSection('accesos-hbr', event)"
+                class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-hbr-tealSoft border border-hbr-teal/25 text-xs font-semibold text-hbr-navy shadow-sm"
+              >
+                Continuar proceso ↓
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta 2: Marco Ético (3ro en móvil debajo del chat, izquierda-abajo en escritorio) -->
+          <div class="order-3 lg:col-span-3 lg:col-start-1 lg:row-start-2">
+            <div class="p-4 sm:p-5 rounded-3xl bg-gradient-to-br from-hbr-sand/85 to-white border border-hbr-sepia shadow-soft-card">
+              <div class="flex items-center gap-2 mb-2">
+                <svg class="w-4 h-4 text-hbr-teal flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <h4 class="text-[11px] font-bold uppercase tracking-wider text-hbr-navy">Marco Ético y Datos</h4>
+              </div>
+              <p class="text-xs text-hbr-muted leading-relaxed mb-3">
+                Este espacio del <strong>Instituto HBR</strong> ofrece orientación psicológica inicial con apoyo virtual y revisión de <strong>nuestro equipo humano</strong>. No sustituye atención médica, psiquiátrica ni urgencias. Mayores de 18 años (menores con autorización legal).
+              </p>
+              <a
+                href="https://drive.google.com/file/d/1G78lsc9Eqn78-sUS3GdkU5hojXXuWuQx/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1 text-xs font-semibold text-hbr-teal hover:text-hbr-navy underline underline-offset-4 transition-colors"
+              >
+                Leer Consentimiento Digital 2027
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ZONA COMERCIAL VISIBLE POST-CHAT (EMBUDO DE SUSCRIPCIÓN HBR)          -->
+    <!-- ===================================================================== -->
+    <section id="accesos-hbr" class="py-6 sm:py-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-hbr-navy via-[#103861] to-[#175966] p-6 sm:p-8 lg:p-10 text-white shadow-sanctuary">
+          <!-- Ornamento sutil -->
+          <svg class="absolute -right-16 -bottom-16 w-72 h-72 opacity-10 pointer-events-none" viewBox="0 0 200 200" fill="none">
+            <path d="M100 100 C100 72, 130 66, 142 90 C156 118, 126 154, 92 150 C52 146, 36 104, 52 66 C70 24, 128 16, 164 46" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <!-- Propuesta de valor comercial cálida y clara -->
+            <div class="lg:col-span-7">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/12 border border-white/20 text-[11px] font-semibold uppercase tracking-wider text-emerald-100 mb-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-300"></span>
+                Programa de Suscripción HBR
+              </span>
+              <h2 class="text-2xl sm:text-3xl font-bold tracking-tight leading-tight mb-2.5">
+                Continúa tu proceso con acompañamiento humano real
+              </h2>
+              <p class="text-sm sm:text-base text-white/85 leading-relaxed mb-5 max-w-2xl">
+                Si esta entrevista te dio claridad y sientes que es momento de transformar lo que hoy te pesa, da el siguiente paso con nuestro <strong>Programa de Suscripción en Asesoría y Acompañamiento Psicológico</strong>: un proceso continuo, cercano y diseñado a la medida de tu vida.
+              </p>
+
+              <!-- 3 beneficios de lectura rápida -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+                <div class="p-3 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                  <p class="font-semibold text-white mb-0.5">Ruta diseñada para tu caso</p>
+                  <p class="text-white/75">Devoluciones claras y herramientas prácticas.</p>
+                </div>
+                <div class="p-3 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                  <p class="font-semibold text-white mb-0.5">Seguimiento entre sesiones</p>
+                  <p class="text-white/75">Continuidad real para sostener tus avances.</p>
+                </div>
+                <div class="p-3 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                  <p class="font-semibold text-white mb-0.5">Presencial Pasto o Virtual</p>
+                  <p class="text-white/75">Horarios flexibles desde cualquier lugar.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Acciones directas de conversión -->
+            <div class="lg:col-span-5 flex flex-col gap-3">
+              <a
+                href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3JvS0E3SIIWb4HEWPh2hVPtqRk_VyiLbjcd-3Rb93AVGwl1GnceEOGtzRvsHKQLh6MWq4IGgsV"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white text-hbr-navy text-sm sm:text-base font-bold hover:bg-hbr-cream hover:-translate-y-0.5 transition-all shadow-lg"
+              >
+                Conocer planes y suscribirme →
+              </a>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <a
+                  href="https://wa.me/573167000876?text=Hola%20Instituto%20HBR%2C%20acabo%20de%20vivir%20la%20experiencia%20en%20el%20Asesor%20Virtual%20y%20quiero%20conocer%20los%20planes%20del%20Programa%20de%20Suscripci%C3%B3n."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-emerald-500 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-600 transition-colors shadow-sm"
+                >
+                  Consultar por WhatsApp
+                </a>
+                <a
+                  href="https://whatsapp.com/channel/0029VbDLA5c84OmJ2fxzyE0B"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-white/12 border border-white/25 text-white text-xs sm:text-sm font-medium hover:bg-white/20 transition-colors"
+                >
+                  Unirme a la comunidad
+                </a>
+              </div>
+
+              <button
+                type="button"
+                onclick="openAndScrollToBlind('blind-servicios')"
+                class="text-center text-xs text-emerald-100/90 hover:text-white underline underline-offset-4 pt-1 transition-colors"
+              >
+                Ver detalle completo de programas, recursos y alianzas ↓
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- INFORMACIÓN COMPLEMENTARIA EN PERSIANAS HORIZONTALES PLEGABLES        -->
+    <!-- ===================================================================== -->
+    <section class="py-6 sm:py-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-6">
+          <span class="text-xs font-semibold uppercase tracking-widest text-hbr-olive">Explora a tu ritmo</span>
+          <h2 class="text-xl sm:text-2xl font-bold text-hbr-navy mt-1">
+            Conoce más sobre el Instituto HBR
+          </h2>
+          <p class="text-xs sm:text-sm text-hbr-muted mt-1">
+            Abre únicamente los apartados que te interesen para conocer cómo trabajamos, nuestros pilares y respuestas frecuentes.
+          </p>
+        </div>
+
+        <div class="space-y-3.5">
+
+          <!-- PERSIANA 1: CÓMO FUNCIONA EL RECORRIDO -->
+          <div id="blind-como-funciona" class="rounded-3xl bg-white/95 border border-hbr-platinumLight shadow-soft-card overflow-hidden">
+            <button
+              type="button"
+              onclick="toggleBlind('blind-como-funciona')"
+              aria-expanded="false"
+              aria-controls="blind-como-funciona-content"
+              class="blind-trigger w-full px-5 sm:px-7 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-hbr-cream/60 transition-colors"
+            >
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="w-10 h-10 rounded-2xl bg-hbr-tealSoft text-hbr-teal font-bold text-sm flex items-center justify-center flex-shrink-0">01</span>
+                <div class="min-w-0">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-hbr-teal">Tecnología con cercanía humana</p>
+                  <h3 class="text-base sm:text-lg font-bold text-hbr-navy truncate">¿Qué sucede cuando completas tu entrevista gratuita?</h3>
+                </div>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-hbr-cream border border-hbr-platinumLight flex items-center justify-center flex-shrink-0 text-hbr-navy">
+                <svg class="blind-chevron w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div id="blind-como-funciona-content" class="blind-content" data-open="false">
+              <div class="blind-inner">
+                <div class="px-5 sm:px-7 pb-6 pt-2 border-t border-hbr-platinumLight/60">
+                  <p class="text-sm text-hbr-muted leading-relaxed mb-5 max-w-3xl">
+                    En el <strong>Instituto HBR — Instituto de Formación Psicológica y Desarrollo Humano, Humanos Renaciendo.</strong> la tecnología nunca reemplaza el vínculo humano: nuestro Asesor Virtual Gratuito es un puente cuidadoso para que puedas expresarte cuando lo necesitas y recibir una devolución psicológica humana real.
+                  </p>
+                  <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <article class="p-5 rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight/80">
+                      <div class="w-10 h-10 rounded-xl bg-hbr-tealSoft text-hbr-teal font-bold text-sm flex items-center justify-center mb-3">01</div>
+                      <h4 class="text-base font-bold text-hbr-navy mb-1.5">Conversas con nuestro Asesor Virtual</h4>
+                      <p class="text-xs sm:text-sm text-hbr-muted leading-relaxed">
+                        Dejas tu <strong>nombre y WhatsApp</strong> al principio para poder enviarte tu devolución, y conversas con libertad durante unos 10 minutos o el tiempo que desees.
+                      </p>
+                    </article>
+                    <article class="p-5 rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight/80">
+                      <div class="w-10 h-10 rounded-xl bg-hbr-oliveSoft text-hbr-olive font-bold text-sm flex items-center justify-center mb-3">02</div>
+                      <h4 class="text-base font-bold text-hbr-navy mb-1.5">Revisión personal del equipo humano</h4>
+                      <p class="text-xs sm:text-sm text-hbr-muted leading-relaxed">
+                        <strong>Nuestro equipo humano</strong> revisa personalmente tu caso desde enfoques basados en evidencia (ACT, Análisis Funcional, TCC, DBT, Humanismo y Enfoque Ecológico).
+                      </p>
+                    </article>
+                    <article class="p-5 rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight/80">
+                      <div class="w-10 h-10 rounded-xl bg-hbr-sand text-hbr-navy font-bold text-sm flex items-center justify-center mb-3">03</div>
+                      <h4 class="text-base font-bold text-hbr-navy mb-1.5">Devolución en video por WhatsApp</h4>
+                      <p class="text-xs sm:text-sm text-hbr-muted leading-relaxed">
+                        Recibes una <strong>devolución en video grabada especialmente para ti</strong> junto con recursos prácticos iniciales para dar tus primeros pasos con claridad.
+                      </p>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PERSIANA 2: PROPÓSITO, BENEFICIOS Y 4 PILARES -->
+          <div id="blind-proposito" class="rounded-3xl bg-white/95 border border-hbr-platinumLight shadow-soft-card overflow-hidden">
+            <button
+              type="button"
+              onclick="toggleBlind('blind-proposito')"
+              aria-expanded="false"
+              aria-controls="blind-proposito-content"
+              class="blind-trigger w-full px-5 sm:px-7 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-hbr-cream/60 transition-colors"
+            >
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="w-10 h-10 rounded-2xl bg-hbr-oliveSoft text-hbr-olive font-bold text-sm flex items-center justify-center flex-shrink-0">02</span>
+                <div class="min-w-0">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-hbr-olive">Propósito y beneficios</p>
+                  <h3 class="text-base sm:text-lg font-bold text-hbr-navy truncate">Alfabetización psicológica y los 4 pilares de HBR</h3>
+                </div>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-hbr-cream border border-hbr-platinumLight flex items-center justify-center flex-shrink-0 text-hbr-navy">
+                <svg class="blind-chevron w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div id="blind-proposito-content" class="blind-content" data-open="false">
+              <div class="blind-inner">
+                <div class="px-5 sm:px-7 pb-6 pt-4 border-t border-hbr-platinumLight/60 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                  <div class="lg:col-span-5 space-y-4">
+                    <p class="text-sm text-hbr-muted leading-relaxed">
+                      En el <strong>Instituto de Formación Psicológica y Desarrollo Humano, Humanos Renaciendo.</strong> creemos que el sufrimiento humano no es un defecto personal: <em>«la persona no es el problema; el problema es el problema»</em>. Acercamos la psicología científica a tu vida diaria en recursos claros y humanos.
+                    </p>
+                    <ul class="space-y-2.5 text-xs sm:text-sm text-hbr-ink">
+                      <li class="flex items-start gap-2.5">
+                        <span class="mt-0.5 w-5 h-5 rounded-full bg-hbr-tealSoft text-hbr-teal flex items-center justify-center flex-shrink-0 text-xs font-bold">✓</span>
+                        <span><strong>Claridad desde el primer momento:</strong> poner en palabras lo que sientes ordena el caos interno.</span>
+                      </li>
+                      <li class="flex items-start gap-2.5">
+                        <span class="mt-0.5 w-5 h-5 rounded-full bg-hbr-oliveSoft text-hbr-olive flex items-center justify-center flex-shrink-0 text-xs font-bold">✓</span>
+                        <span><strong>Cero etiquetas frías ni culpa:</strong> trato sobrio, horizontal y respetuoso de tu historia.</span>
+                      </li>
+                      <li class="flex items-start gap-2.5">
+                        <span class="mt-0.5 w-5 h-5 rounded-full bg-hbr-sand text-hbr-navy flex items-center justify-center flex-shrink-0 text-xs font-bold">✓</span>
+                        <span><strong>Total libertad de decisión:</strong> tú eliges si continúas con recursos, comunidades o acompañamiento personalizado.</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div class="p-4 rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight/80">
+                      <h4 class="text-sm font-bold text-hbr-navy mb-1">1. Ciencia y Divulgación</h4>
+                      <p class="text-xs text-hbr-muted leading-relaxed">ACT, DBT, TCC y Humanismo traducidos en herramientas prácticas para tu cotidianidad.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight/80">
+                      <h4 class="text-sm font-bold text-hbr-navy mb-1">2. Arte y Expresión</h4>
+                      <p class="text-xs text-hbr-muted leading-relaxed">Biblioterapia guiada, escritura reflexiva, narrativa y producción audiovisual sensible.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight/80">
+                      <h4 class="text-sm font-bold text-hbr-navy mb-1">3. Tecnología Situada</h4>
+                      <p class="text-xs text-hbr-muted leading-relaxed">Asistentes virtuales con respaldo humano y seguimiento digital desde Pasto para el mundo.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight/80">
+                      <h4 class="text-sm font-bold text-hbr-navy mb-1">4. Lúdica y Encuentro</h4>
+                      <p class="text-xs text-hbr-muted leading-relaxed">Dispositivos participativos y espacios comunitarios para transitar el crecimiento acompañados.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PERSIANA 3: PROGRAMAS, COMUNIDADES Y ALIANZAS -->
+          <div id="blind-servicios" class="rounded-3xl bg-white/95 border border-hbr-platinumLight shadow-soft-card overflow-hidden">
+            <button
+              type="button"
+              onclick="toggleBlind('blind-servicios')"
+              aria-expanded="false"
+              aria-controls="blind-servicios-content"
+              class="blind-trigger w-full px-5 sm:px-7 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-hbr-cream/60 transition-colors"
+            >
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="w-10 h-10 rounded-2xl bg-hbr-navy text-white font-bold text-sm flex items-center justify-center flex-shrink-0">03</span>
+                <div class="min-w-0">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-hbr-navy">Ven y fórmate para la vida con nosotros</p>
+                  <h3 class="text-base sm:text-lg font-bold text-hbr-navy truncate">Programas de Suscripción, Comunidades y Alianzas HBR</h3>
+                </div>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-hbr-cream border border-hbr-platinumLight flex items-center justify-center flex-shrink-0 text-hbr-navy">
+                <svg class="blind-chevron w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div id="blind-servicios-content" class="blind-content" data-open="false">
+              <div class="blind-inner">
+                <div class="p-5 sm:p-7 border-t border-hbr-platinumLight/60 bg-gradient-to-br from-hbr-navy via-[#103861] to-[#175966] text-white">
+                  <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+
+                    <!-- Tarjeta 1: Programa de Suscripción -->
+                    <div class="p-5 rounded-3xl bg-white text-hbr-ink shadow-lg flex flex-col justify-between ring-2 ring-hbr-terracotta/50">
+                      <div>
+                        <div class="flex items-center justify-between gap-2 mb-2.5">
+                          <span class="px-2.5 py-0.5 rounded-full bg-hbr-tealSoft text-hbr-teal text-[10px] font-bold uppercase">Programa de Suscripción</span>
+                          <span class="text-[11px] text-hbr-muted">Pasto / Virtual</span>
+                        </div>
+                        <h4 class="text-base font-bold text-hbr-navy mb-2">Asesoría y Acompañamiento Psicológico</h4>
+                        <p class="text-xs text-hbr-muted leading-relaxed mb-3.5">
+                          Más que citas sueltas: un camino continuo, cercano y diseñado a la medida de tu historia, con respaldo humano constante y herramientas entre encuentros para que los cambios se sostengan.
+                        </p>
+                        <ul class="space-y-1.5 text-xs text-hbr-ink mb-5">
+                          <li>• <strong>Mapa claro de tu proceso</strong> con devoluciones escritas.</li>
+                          <li>• <strong>Continuidad entre sesiones</strong> y recursos a medida.</li>
+                          <li>• <strong>Ciencia con calidez humana</strong> sin juicios.</li>
+                        </ul>
+                      </div>
+                      <a
+                        href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3JvS0E3SIIWb4HEWPh2hVPtqRk_VyiLbjcd-3Rb93AVGwl1GnceEOGtzRvsHKQLh6MWq4IGgsV"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-2xl bg-hbr-navy text-white text-xs sm:text-sm font-semibold hover:bg-hbr-teal transition-colors"
+                      >
+                        Conocer planes y agendar →
+                      </a>
+                    </div>
+
+                    <!-- Tarjeta 2: Comunidades y Recursos -->
+                    <div class="p-5 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 text-white flex flex-col justify-between">
+                      <div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-white/15 text-emerald-100 text-[10px] font-semibold uppercase mb-2.5">Espacios Colectivos</span>
+                        <h4 class="text-base font-bold mb-2">Comunidades HBR y Recursos Abiertos</h4>
+                        <p class="text-xs text-white/80 leading-relaxed mb-3.5">
+                          Súmate a nuestros espacios abiertos de formación vital, recursos prácticos y labor social:
+                        </p>
+                        <ul class="space-y-1.5 text-xs text-white/90 mb-5">
+                          <li>• <strong>Humanos Renaciendo:</strong> círculos de diálogo y alfabetización psicológica.</li>
+                          <li>• <strong>Círculos de Biblioterapia:</strong> lectura reflexiva para la vida diaria.</li>
+                          <li>• <strong>Alfareros Renaciendo</strong> y ciclos territoriales comunitarios.</li>
+                        </ul>
+                      </div>
+                      <div class="space-y-2">
+                        <a href="https://whatsapp.com/channel/0029VbDLA5c84OmJ2fxzyE0B" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-2xl bg-white text-hbr-navy text-xs sm:text-sm font-semibold hover:bg-hbr-cream transition-colors">
+                          Unirme al Canal de WhatsApp
+                        </a>
+                        <a href="https://sites.google.com/view/hubercorpp/recursos?authuser=0" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-white/10 border border-white/25 text-white text-xs font-medium hover:bg-white/20 transition-colors">
+                          Explorar Recursos y Biblioterapia
+                        </a>
+                      </div>
+                    </div>
+
+                    <!-- Tarjeta 3: Línea Directa y Alianzas -->
+                    <div class="p-5 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 text-white flex flex-col justify-between">
+                      <div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-white/15 text-amber-100 text-[10px] font-semibold uppercase mb-2.5">Contacto Directo</span>
+                        <h4 class="text-base font-bold mb-2">Línea Directa y Alianzas Territoriales</h4>
+                        <p class="text-xs text-white/80 leading-relaxed mb-3.5">
+                          ¿Deseas resolver dudas, articular un ciclo en tu barrio, colegio o fundación, o conversar con nuestro equipo humano?
+                        </p>
+                        <div class="p-3 rounded-2xl bg-white/10 border border-white/15 text-xs space-y-1 mb-5">
+                          <p class="font-semibold text-white">Equipo humano HBR</p>
+                          <p class="text-white/85">Instituto HBR — Humanos Renaciendo.</p>
+                          <p class="text-white/75">Manzana 6 Casa 33 Barrio Abualongo, Pasto, Nariño, Colombia.</p>
+                        </div>
+                      </div>
+                      <div class="space-y-2">
+                        <a href="https://wa.me/573167000876?text=Hola%20Instituto%20HBR%2C%20acabo%20de%20visitar%20la%20p%C3%A1gina%20de%20orientaci%C3%B3n%20gratuita%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-2xl bg-emerald-500 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-600 transition-colors">
+                          Escribir por WhatsApp
+                        </a>
+                        <a href="https://sites.google.com/view/hubercorpp/hbr?authuser=0" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center px-4 py-2 rounded-2xl bg-white/10 border border-white/25 text-white text-xs font-medium hover:bg-white/20 transition-colors">
+                          Visitar Sitio Web Principal HBR
+                        </a>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PERSIANA 4: PREGUNTAS FRECUENTES -->
+          <div id="blind-preguntas" class="rounded-3xl bg-white/95 border border-hbr-platinumLight shadow-soft-card overflow-hidden">
+            <button
+              type="button"
+              onclick="toggleBlind('blind-preguntas')"
+              aria-expanded="false"
+              aria-controls="blind-preguntas-content"
+              class="blind-trigger w-full px-5 sm:px-7 py-4 sm:py-5 text-left flex items-center justify-between gap-4 hover:bg-hbr-cream/60 transition-colors"
+            >
+              <div class="flex items-center gap-3.5 min-w-0">
+                <span class="w-10 h-10 rounded-2xl bg-hbr-sand text-hbr-navy font-bold text-sm flex items-center justify-center flex-shrink-0">04</span>
+                <div class="min-w-0">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-hbr-teal">Resolvemos tus dudas</p>
+                  <h3 class="text-base sm:text-lg font-bold text-hbr-navy truncate">Preguntas frecuentes sobre la orientación</h3>
+                </div>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-hbr-cream border border-hbr-platinumLight flex items-center justify-center flex-shrink-0 text-hbr-navy">
+                <svg class="blind-chevron w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div id="blind-preguntas-content" class="blind-content" data-open="false">
+              <div class="blind-inner">
+                <div class="px-5 sm:px-7 pb-6 pt-3 border-t border-hbr-platinumLight/60 space-y-2.5">
+                  <div class="rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-3.5 text-left flex items-center justify-between gap-4 hover:bg-white/70 transition-colors">
+                      <span class="text-sm font-semibold text-hbr-navy">¿Esta entrevista y la devolución en video realmente son gratuitas?</span>
+                      <svg class="w-4 h-4 text-hbr-teal transform transition-transform duration-200 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="hidden px-5 pb-4 text-xs sm:text-sm text-hbr-muted leading-relaxed border-t border-hbr-platinumLight/50 pt-3">
+                      Sí. Es nuestra forma cálida y transparente de darte la bienvenida al <strong>Instituto HBR — Humanos Renaciendo</strong>, para que vivas nuestra manera humana y basada en evidencia de acompañar antes de decidir si continúas en el Programa de Suscripción o en nuestras comunidades.
+                    </div>
+                  </div>
+
+                  <div class="rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-3.5 text-left flex items-center justify-between gap-4 hover:bg-white/70 transition-colors">
+                      <span class="text-sm font-semibold text-hbr-navy">¿Me atiende solo una inteligencia artificial o hay un humano detrás?</span>
+                      <svg class="w-4 h-4 text-hbr-teal transform transition-transform duration-200 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="hidden px-5 pb-4 text-xs sm:text-sm text-hbr-muted leading-relaxed border-t border-hbr-platinumLight/50 pt-3">
+                      Nuestro <strong>Asesor Virtual Gratuito</strong> acompaña la entrevista inicial a cualquier hora, pero detrás hay un encuentro humano real: <strong>nuestro equipo humano</strong> revisa personalmente tu caso y graba tu <strong>devolución en video</strong> para enviártela por WhatsApp.
+                    </div>
+                  </div>
+
+                  <div class="rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-3.5 text-left flex items-center justify-between gap-4 hover:bg-white/70 transition-colors">
+                      <span class="text-sm font-semibold text-hbr-navy">¿Por qué debo dejar mi nombre y WhatsApp al principio de la entrevista?</span>
+                      <svg class="w-4 h-4 text-hbr-teal transform transition-transform duration-200 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="hidden px-5 pb-4 text-xs sm:text-sm text-hbr-muted leading-relaxed border-t border-hbr-platinumLight/50 pt-3">
+                      Es el único canal directo mediante el cual nuestro equipo puede enviarte tu devolución personalizada en video y tus recursos iniciales. Tus datos se protegen estrictamente bajo la <strong>Ley 1581 de 2012</strong> y la <strong>Ley 1090 de 2006</strong> en Colombia.
+                    </div>
+                  </div>
+
+                  <div class="rounded-2xl bg-hbr-cream/70 border border-hbr-platinumLight overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-3.5 text-left flex items-center justify-between gap-4 hover:bg-white/70 transition-colors">
+                      <span class="text-sm font-semibold text-hbr-navy">¿Este chat sirve si estoy atravesando una crisis grave o emergencia?</span>
+                      <svg class="w-4 h-4 text-hbr-teal transform transition-transform duration-200 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="hidden px-5 pb-4 text-xs sm:text-sm text-hbr-muted leading-relaxed border-t border-hbr-platinumLight/50 pt-3">
+                      No. Ante riesgo inminente, ideación suicida activa o violencia en curso, comunícate de inmediato en Colombia con la <strong>Línea 192 (opción 4)</strong>, <strong>Línea 123</strong>, <strong>Línea 155</strong> o acude a urgencias de tu EPS.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- PIE DE PÁGINA INSTITUCIONAL                                           -->
+  <!-- ===================================================================== -->
+  <footer class="mt-6 border-t border-hbr-platinumLight bg-white/85 backdrop-blur-sm">
+    <!-- Franja de Líneas de Crisis -->
+    <div class="bg-hbr-sand/70 border-b border-hbr-sepia px-4 py-3.5">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 text-center sm:text-left">
+        <p class="text-xs text-hbr-navy">
+          <strong>¿Emergencia emocional o riesgo inmediato?</strong> Este chat no atiende urgencias. En Colombia activa:
+          <span class="font-semibold text-hbr-teal">Línea 192 (opción 4)</span> ·
+          <span class="font-semibold text-hbr-teal">Línea 123</span> ·
+          <span class="font-semibold text-hbr-teal">Línea 155</span> · Urgencias EPS.
+        </p>
+        <button type="button" onclick="openCrisisModal()" class="text-xs font-semibold text-hbr-navy underline underline-offset-4 hover:text-hbr-teal whitespace-nowrap">
+          Ver rutas completas
+        </button>
+      </div>
+    </div>
+
+    <!-- Contenido Footer -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 items-start">
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-9 h-9 rounded-full bg-hbr-cream border border-hbr-platinumLight flex items-center justify-center p-1 flex-shrink-0">
+              <svg viewBox="0 0 120 120" class="w-full h-full" fill="none">
+                <path d="M60 60 C60 44, 78 40, 86 54 C95 70, 78 92, 58 90 C34 88, 24 62, 34 40 C44 16, 78 12, 98 30" stroke="#0B2C52" stroke-width="6.5" stroke-linecap="round" />
+                <path d="M60 60 C60 74, 42 78, 35 64 C27 48, 44 28, 64 30 C86 32, 96 56, 86 78" stroke="#1E737D" stroke-width="6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-base font-bold text-hbr-navy leading-tight">Instituto HBR</p>
+              <p class="text-[11px] text-hbr-teal font-medium">Instituto de Formación Psicológica y Desarrollo Humano, Humanos Renaciendo.</p>
+            </div>
+          </div>
+          <p class="text-xs font-medium text-hbr-navy leading-snug">Psicología para la gente en movimiento</p>
+          <p class="text-xs italic text-hbr-teal mb-2">Porque estar juntos es la forma de transitar el crecimiento</p>
+          <p class="text-xs text-hbr-muted leading-relaxed">
+            Manzana 6 Casa 33 Barrio Abualongo, Pasto, Nariño, Colombia — Cobertura virtual nacional e internacional.
+          </p>
+        </div>
+
+        <div class="text-xs space-y-2">
+          <p class="font-bold text-hbr-navy uppercase tracking-wider mb-2">Ecosistema HBR</p>
+          <a href="https://sites.google.com/view/hubercorpp/hbr?authuser=0" target="_blank" rel="noopener noreferrer" class="block text-hbr-muted hover:text-hbr-teal transition-colors">Sitio Web Institucional</a>
+          <a href="https://sites.google.com/view/hubercorpp/recursos?authuser=0" target="_blank" rel="noopener noreferrer" class="block text-hbr-muted hover:text-hbr-teal transition-colors">Portal de Recursos y Biblioterapia</a>
+          <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3JvS0E3SIIWb4HEWPh2hVPtqRk_VyiLbjcd-3Rb93AVGwl1GnceEOGtzRvsHKQLh6MWq4IGgsV" target="_blank" rel="noopener noreferrer" class="block text-hbr-muted hover:text-hbr-teal transition-colors">Agenda de Suscripción y Citas</a>
+          <a href="https://drive.google.com/file/d/1G78lsc9Eqn78-sUS3GdkU5hojXXuWuQx/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="block text-hbr-muted hover:text-hbr-teal transition-colors">Consentimiento Informado Digital 2027</a>
+        </div>
+
+        <div class="text-xs space-y-2">
+          <p class="font-bold text-hbr-navy uppercase tracking-wider mb-2">Atención y Orientación</p>
+          <p class="text-hbr-muted">Dirección institucional: <strong class="text-hbr-navy">Huber Córdoba</strong></p>
+          <p class="text-hbr-muted">Sede física: <span class="text-hbr-navy">Manzana 6 Casa 33 Barrio Abualongo, Pasto, Nariño, Colombia</span></p>
+          <p class="text-hbr-muted">WhatsApp: <a href="https://wa.me/573167000876" target="_blank" rel="noopener noreferrer" class="text-hbr-teal hover:underline font-medium">+57 316 700 0876</a></p>
+          <p class="text-hbr-muted">Correo: <a href="mailto:hubercorpp@gmail.com" target="_blank" rel="noopener noreferrer" class="text-hbr-teal hover:underline font-medium">hubercorpp@gmail.com</a></p>
+          <p class="text-hbr-muted pt-1 text-[11px]">© 2027 Instituto HBR — Instituto de Formación Psicológica y Desarrollo Humano, Humanos Renaciendo.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL COMPACTO Y ACCESIBLE: ¿NECESITAS AYUDA URGENTE?                 -->
+  <!-- ===================================================================== -->
+  <div
+    id="crisis-modal"
+    onclick="if (event.target === this) closeCrisisModal();"
+    class="hidden fixed inset-0 z-50 bg-hbr-navy/55 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="crisis-modal-title"
+  >
+    <div class="w-full max-w-[350px] sm:max-w-lg max-h-[82dvh] rounded-3xl bg-white border border-hbr-platinumLight shadow-sanctuary flex flex-col overflow-hidden">
+      <!-- Encabezado fijo -->
+      <div class="flex items-start justify-between gap-2 px-4 sm:px-6 pt-4 pb-3 border-b border-hbr-platinumLight/70 flex-shrink-0">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-hbr-terracotta">Protocolo de Urgencias</span>
+          <h3 id="crisis-modal-title" class="text-base sm:text-lg font-bold text-hbr-navy leading-snug">No estás solo. Activa ayuda inmediata</h3>
+        </div>
+        <button type="button" onclick="closeCrisisModal()" class="p-1.5 rounded-xl text-hbr-muted hover:bg-hbr-sand hover:text-hbr-navy transition-colors" aria-label="Cerrar ventana de urgencias">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Cuerpo desplazable si la pantalla es muy pequeña -->
+      <div class="px-4 sm:px-6 py-3.5 overflow-y-auto flex-1 space-y-2.5">
+        <p class="text-xs sm:text-sm text-hbr-muted leading-relaxed">
+          Un asistente virtual no atiende emergencias. Si atraviesas una crisis aguda o riesgo inminente, comunícate de inmediato en Colombia:
+        </p>
+
+        <div class="p-3 rounded-2xl bg-hbr-tealSoft/75 border border-hbr-teal/20 flex items-center justify-between gap-2.5">
+          <div class="min-w-0">
+            <p class="text-xs sm:text-sm font-bold text-hbr-navy">Línea 192 — Opción 4</p>
+            <p class="text-[11px] text-hbr-muted">Salud Mental Nacional (MinSalud)</p>
+          </div>
+          <a href="tel:192" class="px-3 py-1.5 rounded-xl bg-hbr-teal text-white text-xs font-semibold hover:opacity-90 whitespace-nowrap">Llamar 192</a>
+        </div>
+
+        <div class="p-3 rounded-2xl bg-hbr-sand/85 border border-hbr-sepia flex items-center justify-between gap-2.5">
+          <div class="min-w-0">
+            <p class="text-xs sm:text-sm font-bold text-hbr-navy">Línea 123</p>
+            <p class="text-[11px] text-hbr-muted">Emergencias, Ambulancia y Policía</p>
+          </div>
+          <a href="tel:123" class="px-3 py-1.5 rounded-xl bg-hbr-navy text-white text-xs font-semibold hover:opacity-90 whitespace-nowrap">Llamar 123</a>
+        </div>
+
+        <div class="p-3 rounded-2xl bg-hbr-oliveSoft/75 border border-hbr-olive/20 flex items-center justify-between gap-2.5">
+          <div class="min-w-0">
+            <p class="text-xs sm:text-sm font-bold text-hbr-navy">Línea 155</p>
+            <p class="text-[11px] text-hbr-muted">Orientación a mujeres víctimas de violencia</p>
+          </div>
+          <a href="tel:155" class="px-3 py-1.5 rounded-xl bg-hbr-olive text-white text-xs font-semibold hover:opacity-90 whitespace-nowrap">Llamar 155</a>
+        </div>
+
+        <p class="text-[11px] text-hbr-muted leading-relaxed pt-0.5">
+          También acude a <strong>Urgencias de tu EPS</strong> u hospital cercano y avisa a una persona de confianza presente físicamente.
+        </p>
+      </div>
+
+      <!-- Botón inferior siempre visible -->
+      <div class="px-4 sm:px-6 py-3 border-t border-hbr-platinumLight/70 bg-hbr-cream/60 flex-shrink-0">
+        <button type="button" onclick="closeCrisisModal()" class="w-full py-2.5 rounded-2xl bg-hbr-navy text-white text-xs sm:text-sm font-semibold hover:bg-hbr-navyLight transition-colors">
+          Entendido · Volver a la página
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: CONTINUIDAD, USO Y PRIVACIDAD DEL CHAT                         -->
+  <!-- ===================================================================== -->
+  <div
+    id="continuity-modal"
+    onclick="if (event.target === this) closeContinuityModal();"
+    class="hidden fixed inset-0 z-50 bg-hbr-navy/55 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="continuity-modal-title"
+  >
+    <div class="w-full max-w-[360px] sm:max-w-lg max-h-[84dvh] rounded-3xl bg-white border border-hbr-platinumLight shadow-sanctuary flex flex-col overflow-hidden">
+      <div class="flex items-start justify-between gap-2 px-5 pt-4 pb-3 border-b border-hbr-platinumLight/70 flex-shrink-0">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-hbr-teal">Transparencia y Cuidado</span>
+          <h3 id="continuity-modal-title" class="text-base sm:text-lg font-bold text-hbr-navy leading-snug">Continuidad y privacidad de tu entrevista</h3>
+        </div>
+        <button type="button" onclick="closeContinuityModal()" class="p-1.5 rounded-xl text-hbr-muted hover:bg-hbr-sand hover:text-hbr-navy transition-colors" aria-label="Cerrar ventana">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="px-5 py-4 overflow-y-auto flex-1 space-y-3 text-xs sm:text-sm text-hbr-muted leading-relaxed">
+        <div class="p-3.5 rounded-2xl bg-hbr-tealSoft/55 border border-hbr-teal/20">
+          <p class="font-bold text-hbr-navy mb-1">1. Continuidad durante tu entrevista</p>
+          <p>
+            Tu conversación permanece continua mientras utilizas este mismo dispositivo, incluso si alternas entre la vista <strong>Normal</strong> y el modo <strong>Enfoque</strong> dentro de la página.
+          </p>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-hbr-sand/70 border border-hbr-sepia">
+          <p class="font-bold text-hbr-navy mb-1">2. Conversación temporal y manejo reservado</p>
+          <p>
+            Con el paso del tiempo la conversación visible en tu pantalla se borrará, ya que lo realmente valioso de este espacio es el <strong>servicio de orientación y acompañamiento psicológico</strong> que recibes, y no acumular historiales antiguos. Aunque en el Instituto HBR conservamos un archivo interno confidencial para revisar cada caso, nos reservamos estrictamente su manejo y no habilitamos consultas ni entregas de conversaciones pasadas.
+          </p>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-hbr-oliveSoft/65 border border-hbr-olive/20">
+          <p class="font-bold text-hbr-navy mb-1">3. Siempre disponible para escuchar lo que de verdad necesitas</p>
+          <p>
+            El Asesor Virtual está disponible en todo momento para que vuelvas cuando quieras a aclarar tus dudas. Escuchar tus casos e inquietudes reales es fundamental para nosotros: nos permite comprender qué necesita verdaderamente la gente y diseñar nuestro trabajo a partir de esas necesidades reales, y no desde lo que nosotros suponemos.
+          </p>
+        </div>
+      </div>
+
+      <div class="px-5 py-3 border-t border-hbr-platinumLight/70 bg-hbr-cream/60 flex-shrink-0">
+        <button type="button" onclick="closeContinuityModal()" class="w-full py-2.5 rounded-2xl bg-hbr-navy text-white text-xs sm:text-sm font-semibold hover:bg-hbr-navyLight transition-colors">
+          Entendido · Volver al chat
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- NOTIFICACIÓN TOAST DISCRETA (Sin usar alert())                        -->
+  <!-- ===================================================================== -->
+  <div id="toast-box" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300 max-w-[90vw]">
+    <div class="px-4 py-2.5 rounded-2xl bg-hbr-navy/95 backdrop-blur-md text-white text-xs sm:text-sm font-medium shadow-sanctuary flex items-center gap-2 border border-white/15">
+      <span class="w-2 h-2 rounded-full bg-emerald-300 flex-shrink-0"></span>
+      <span id="toast-message">Mensaje</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- LÓGICA INTEGRAL: AUDIO + PAUSA GUIADA + INTERACCIÓN + CHATBOT         -->
+  <!-- ===================================================================== -->
+  <script>
+    /* -------------------------------------------------------------------------
+     * 1. CONFIGURACIÓN DE PISTAS DE MÚSICA AMBIENTAL (GITHUB PAGES + RESPALDO)
+     * ------------------------------------------------------------------------- */
+    const AUDIO_TRACKS = {
+      piano: {
+        name: 'Piano Sereno',
+        url: 'https://hubercorpp-hash.github.io/hbr-recursos/audio/piano-sereno.mp3.mp3',
+        chords: [
+          ['C3', 'G3', 'B3', 'D4'],
+          ['A2', 'E3', 'G3', 'C4'],
+          ['F2', 'C3', 'E3', 'A3'],
+          ['G2', 'D3', 'A3', 'B3']
+        ],
+        intervalMs: 7800,
+        duration: '6.5s'
+      },
+      naturaleza: {
+        name: 'Naturaleza Limpia',
+        url: 'https://hubercorpp-hash.github.io/hbr-recursos/audio/naturaleza-limpia.mp3.mp3',
+        chords: [
+          ['D3', 'A3', 'C#4', 'E4'],
+          ['B2', 'F#3', 'A3', 'D4'],
+          ['G2', 'D3', 'F#3', 'B3'],
+          ['A2', 'E3', 'G3', 'C#4']
+        ],
+        intervalMs: 8800,
+        duration: '7.4s'
+      },
+      armonia: {
+        name: 'Armonía Profunda',
+        url: 'https://hubercorpp-hash.github.io/hbr-recursos/audio/armonia-profunda.mp3.mp3',
+        chords: [
+          ['F2', 'C3', 'G3', 'A3'],
+          ['D2', 'A2', 'E3', 'F3'],
+          ['Bb2', 'F3', 'A3', 'C4'],
+          ['C2', 'G2', 'D3', 'E3']
+        ],
+        intervalMs: 9200,
+        duration: '8s'
+      }
+    };
+
+    /* -------------------------------------------------------------------------
+     * 2. MOTOR DE AUDIO AMBIENTAL + MENÚ CENTRAL DESPLEGABLE
+     * ------------------------------------------------------------------------- */
+    const audioState = {
+      isPlaying: false,
+      mode: 'piano',
+      volume: 48,
+      duckedForBreathing: false,
+      activeEngine: null, // 'mp3' | 'synth'
+      htmlAudio: null,
+      fadeInterval: null,
+      synthInitialized: false,
+      masterGain: null,
+      padSynth: null,
+      loopId: null,
+      chordIndex: 0
+    };
+
+    function getEffectiveAudioGain(engineType) {
+      const base = Math.max(0, Math.min(1, audioState.volume / 100));
+      const duckFactor = audioState.duckedForBreathing ? 0.78 : 1.0;
+      const engineScale = engineType === 'mp3' ? 0.72 : 0.42;
+      return Math.max(0, Math.min(1, base * duckFactor * engineScale));
+    }
+
+    function applyCurrentAudioVolume(rampMs = 450) {
+      if (!audioState.isPlaying) return;
+      if (audioState.activeEngine === 'mp3' && audioState.htmlAudio) {
+        fadeHtmlAudio(audioState.htmlAudio, getEffectiveAudioGain('mp3'), rampMs);
+      } else if (audioState.activeEngine === 'synth' && audioState.synthInitialized && audioState.masterGain) {
+        try {
+          audioState.masterGain.gain.rampTo(getEffectiveAudioGain('synth'), rampMs / 1000);
+        } catch (e) {}
+      }
+    }
+
+    function setAmbientDucking(shouldDuck) {
+      if (audioState.duckedForBreathing === shouldDuck) return;
+      audioState.duckedForBreathing = shouldDuck;
+      applyCurrentAudioVolume(600);
+    }
+
+    function fadeHtmlAudio(audioEl, targetVol, durationMs = 1200, onComplete = null) {
+      if (audioState.fadeInterval) {
+        clearInterval(audioState.fadeInterval);
+        audioState.fadeInterval = null;
+      }
+      if (!audioEl) {
+        if (onComplete) onComplete();
+        return;
+      }
+      const steps = 24;
+      const stepTime = Math.max(16, durationMs / steps);
+      const startVol = audioEl.volume;
+      const delta = (targetVol - startVol) / steps;
+      let currentStep = 0;
+
+      audioState.fadeInterval = setInterval(() => {
+        currentStep++;
+        audioEl.volume = Math.max(0, Math.min(1, startVol + delta * currentStep));
+        if (currentStep >= steps) {
+          clearInterval(audioState.fadeInterval);
+          audioState.fadeInterval = null;
+          audioEl.volume = Math.max(0, Math.min(1, targetVol));
+          if (onComplete) onComplete();
+        }
+      }, stepTime);
+    }
+
+    function initCleanSynthEngine() {
+      if (audioState.synthInitialized || typeof Tone === 'undefined') return;
+      try {
+        audioState.masterGain = new Tone.Gain(0).toDestination();
+        const reverb = new Tone.Reverb({ decay: 7.5, wet: 0.58 }).connect(audioState.masterGain);
+        const lowpassFilter = new Tone.Filter({ frequency: 520, type: 'lowpass', rolloff: -24 }).connect(reverb);
+        audioState.padSynth = new Tone.PolySynth(Tone.Synth, {
+          oscillator: { type: 'sine' },
+          envelope: { attack: 3.2, decay: 1.8, sustain: 0.55, release: 5.0 }
+        }).connect(lowpassFilter);
+        audioState.padSynth.volume.value = -13;
+        audioState.synthInitialized = true;
+      } catch (err) {
+        console.warn('Error inicializando respaldo armónico:', err);
+      }
+    }
+
+    function scheduleCleanChordLoop() {
+      if (!audioState.isPlaying || audioState.activeEngine !== 'synth' || !audioState.synthInitialized) return;
+      try {
+        const track = AUDIO_TRACKS[audioState.mode] || AUDIO_TRACKS.piano;
+        const chord = track.chords[audioState.chordIndex % track.chords.length];
+        audioState.chordIndex++;
+        audioState.padSynth.triggerAttackRelease(chord, track.duration);
+        audioState.loopId = setTimeout(scheduleCleanChordLoop, track.intervalMs);
+      } catch (err) {}
+    }
+
+    function stopSynthEngine() {
+      if (audioState.loopId) {
+        clearTimeout(audioState.loopId);
+        audioState.loopId = null;
+      }
+      if (audioState.synthInitialized && audioState.masterGain && audioState.padSynth) {
+        try {
+          audioState.masterGain.gain.rampTo(0, 1.0);
+          audioState.padSynth.releaseAll();
+        } catch (err) {}
+      }
+    }
+
+    function stopMp3Engine(immediate = false) {
+      if (!audioState.htmlAudio) return;
+      const currentAudio = audioState.htmlAudio;
+      if (immediate) {
+        if (audioState.fadeInterval) {
+          clearInterval(audioState.fadeInterval);
+          audioState.fadeInterval = null;
+        }
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+      } else {
+        fadeHtmlAudio(currentAudio, 0, 900, () => {
+          currentAudio.pause();
+        });
+      }
+    }
+
+    async function startMusic(silentToast = false) {
+      const track = AUDIO_TRACKS[audioState.mode] || AUDIO_TRACKS.piano;
+      stopSynthEngine();
+      if (audioState.htmlAudio) stopMp3Engine(true);
+
+      if (track.url && track.url.trim().length > 0) {
+        try {
+          const audioEl = new Audio(track.url.trim());
+          audioEl.preload = 'auto';
+          audioEl.loop = true;
+          audioEl.volume = 0;
+          audioState.htmlAudio = audioEl;
+          audioState.activeEngine = 'mp3';
+          audioState.isPlaying = true;
+
+          await audioEl.play();
+          fadeHtmlAudio(audioEl, getEffectiveAudioGain('mp3'), 1400);
+          updateAudioUI();
+          if (!silentToast) showToast(`Música ambiental: ${track.name}`);
+          return;
+        } catch (err) {
+          console.warn('No se pudo cargar el MP3 externo; activando respaldo armónico:', err);
+        }
+      }
+
+      try {
+        if (typeof Tone !== 'undefined') {
+          await Tone.start();
+          initCleanSynthEngine();
+          audioState.activeEngine = 'synth';
+          audioState.isPlaying = true;
+          audioState.chordIndex = 0;
+          audioState.masterGain.gain.cancelScheduledValues(Tone.now());
+          audioState.masterGain.gain.rampTo(getEffectiveAudioGain('synth'), 1.4);
+          scheduleCleanChordLoop();
+          updateAudioUI();
+          if (!silentToast) showToast(`Música ambiental: ${track.name}`);
+        }
+      } catch (err) {
+        audioState.isPlaying = false;
+        updateAudioUI();
+        if (!silentToast) showToast('No fue posible iniciar el audio en este navegador.');
+      }
+    }
+
+    function stopMusicCompletely(silentToast = false) {
+      audioState.isPlaying = false;
+      stopSynthEngine();
+      if (audioState.htmlAudio) {
+        const audioToStop = audioState.htmlAudio;
+        fadeHtmlAudio(audioToStop, 0, 900, () => {
+          audioToStop.pause();
+        });
+      }
+      updateAudioUI();
+      if (!silentToast) showToast('Música ambiental desactivada.');
+    }
+
+    function toggleMusic(forcePlay = false) {
+      if (forcePlay && !audioState.isPlaying) {
+        startMusic();
+        return;
+      }
+      if (audioState.isPlaying) {
+        stopMusicCompletely();
+      } else {
+        startMusic();
+      }
+    }
+
+    function selectSoundscape(mode) {
+      if (!AUDIO_TRACKS[mode]) return;
+      const changed = audioState.mode !== mode;
+      audioState.mode = mode;
+      if (audioState.isPlaying && !changed) {
+        updateAudioUI();
+        return;
+      }
+      startMusic();
+    }
+
+    function updateVolume(val) {
+      audioState.volume = Number(val);
+      const pct = document.getElementById('music-volume-pct');
+      if (pct) pct.textContent = `${audioState.volume}%`;
+      if (audioState.isPlaying) {
+        if (audioState.activeEngine === 'mp3' && audioState.htmlAudio) {
+          audioState.htmlAudio.volume = getEffectiveAudioGain('mp3');
+        } else if (audioState.activeEngine === 'synth' && audioState.synthInitialized && audioState.masterGain) {
+          audioState.masterGain.gain.rampTo(getEffectiveAudioGain('synth'), 0.25);
+        }
+      }
+    }
+
+    function updateAudioUI() {
+      const track = AUDIO_TRACKS[audioState.mode] || AUDIO_TRACKS.piano;
+      const dot = document.getElementById('music-status-dot');
+      const pillLabel = document.getElementById('music-pill-label');
+      const subLabel = document.getElementById('dropdown-music-track-sub');
+      const mainToggleLabel = document.getElementById('music-main-toggle-label');
+      const iconPlay = document.getElementById('dropdown-icon-play');
+      const iconPause = document.getElementById('dropdown-icon-pause');
+      const focusMusicLabel = document.getElementById('chat-focus-music-label');
+
+      ['piano', 'naturaleza', 'armonia'].forEach((key) => {
+        const btn = document.getElementById(`preset-${key}`);
+        if (!btn) return;
+        if (audioState.isPlaying && audioState.mode === key) {
+          btn.classList.add('ring-2', 'ring-hbr-navy', 'font-semibold');
+        } else {
+          btn.classList.remove('ring-2', 'ring-hbr-navy', 'font-semibold');
+        }
+      });
+
+      if (audioState.isPlaying) {
+        if (dot) {
+          dot.classList.remove('bg-hbr-platinum');
+          dot.classList.add('bg-emerald-500', 'animate-pulse');
+        }
+        if (pillLabel) pillLabel.textContent = track.name;
+        if (subLabel) subLabel.textContent = `Sonando · ${track.name}`;
+        if (mainToggleLabel) mainToggleLabel.textContent = 'Desactivar música';
+        if (iconPlay) iconPlay.classList.add('hidden');
+        if (iconPause) iconPause.classList.remove('hidden');
+        if (focusMusicLabel) focusMusicLabel.textContent = 'Música: On';
+      } else {
+        if (dot) {
+          dot.classList.add('bg-hbr-platinum');
+          dot.classList.remove('bg-emerald-500', 'animate-pulse');
+        }
+        if (pillLabel) pillLabel.textContent = 'Música · Pausa';
+        if (subLabel) subLabel.textContent = 'En silencio';
+        if (mainToggleLabel) mainToggleLabel.textContent = 'Activar música';
+        if (iconPlay) iconPlay.classList.remove('hidden');
+        if (iconPause) iconPause.classList.add('hidden');
+        if (focusMusicLabel) focusMusicLabel.textContent = 'Música: Off';
+      }
+    }
+
+    function toggleMusicMenu(event) {
+      if (event) event.stopPropagation();
+      const panel = document.getElementById('music-dropdown-panel');
+      const trigger = document.getElementById('music-pill-trigger');
+      const chevron = document.getElementById('music-pill-chevron');
+      if (!panel) return;
+      const willOpen = panel.classList.contains('hidden');
+      panel.classList.toggle('hidden', !willOpen);
+      if (trigger) trigger.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      if (chevron) chevron.classList.toggle('rotate-180', willOpen);
+    }
+
+    function closeMusicMenu() {
+      const panel = document.getElementById('music-dropdown-panel');
+      const trigger = document.getElementById('music-pill-trigger');
+      const chevron = document.getElementById('music-pill-chevron');
+      if (!panel || panel.classList.contains('hidden')) return;
+      panel.classList.add('hidden');
+      if (trigger) trigger.setAttribute('aria-expanded', 'false');
+      if (chevron) chevron.classList.remove('rotate-180');
+    }
+
+    document.addEventListener('click', (event) => {
+      const anchor = document.getElementById('music-control-anchor');
+      if (anchor && !anchor.contains(event.target)) {
+        closeMusicMenu();
+      }
+    });
+
+    /* -------------------------------------------------------------------------
+     * 3. MINIAPLICACIÓN «PAUSA GUIADA» + PERSONAJE INTERACTIVO
+     *    - Reloj único sincronizado (requestAnimationFrame) para los 3 momentos:
+     *      Aterrizaje (30s) -> Regulación (120s: 4-6 o 4-8) -> Integración (30s)
+     *    - Transformaciones SVG nativas con pivote exacto (100% compatible con
+     *      Chrome, Safari iOS, Android y Google Sites).
+     *    - Interacciones con cursor, toque, cosquillas y botón «Respira conmigo».
+     * ------------------------------------------------------------------------- */
+    const PAUSA_CONFIG = {
+      landingMs: 30000,       // 0:00 - 0:30 Aterrizaje
+      regulationMs: 120000,   // 0:30 - 2:30 Regulación (2 min)
+      integrationMs: 30000,   // 2:30 - 3:00 Integración
+      totalMs: 180000,        // 3:00 totales
+      ringCircumference: 2 * Math.PI * 144,
+      rhythms: {
+        '4-6': { inhaleMs: 4000, exhaleMs: 6000, label: '4–6' },
+        '4-8': { inhaleMs: 4000, exhaleMs: 8000, label: '4–8' }
+      }
+    };
+
+    const pausaState = {
+      mode: 'idle',           // 'idle' | 'guided' | 'free' | 'closing'
+      rhythm: '4-6',
+      isPaused: false,
+      elapsedMs: 0,
+      freeElapsedMs: 0,
+      lastFrameTs: 0,
+      rafId: null,
+      soundEnabled: false,
+      lastPhaseKey: '',
+      lastPhraseKey: '',
+      laughStartTs: 0,
+      laughDurationMs: 1850,
+      waveSide: 1,
+      cueSynth: null,
+      cueInitialized: false
+    };
+
+    const characterPointer = {
+      initialized: false,
+      isHovering: false,
+      targetX: 0,
+      targetY: 0,
+      smoothX: 0,
+      smoothY: 0,
+      hoverBlend: 0,
+      waveLeftBlend: 0,
+      waveRightBlend: 0,
+      tickleEnergy: 0,
+      lastMoveX: null,
+      lastMoveY: null,
+      lastTickleLaughTs: 0,
+      lastTouchTs: 0,
+      touchHoldUntilTs: 0,
+      nextBlinkTs: 0,
+      blinkEndTs: 0
+    };
+
+    function prefersReducedMotion() {
+      return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    }
+
+    function ensureBreathLoopRunning() {
+      if (!pausaState.rafId) {
+        pausaState.lastFrameTs = performance.now();
+        pausaState.rafId = requestAnimationFrame(pausaAnimationTick);
+      }
+    }
+
+    function formatClockMMSS(ms) {
+      const safe = Math.max(0, Math.ceil(ms / 1000));
+      const m = Math.floor(safe / 60);
+      const s = safe % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function setBreathPhrase(key, text) {
+      if (pausaState.lastPhraseKey === key) return;
+      pausaState.lastPhraseKey = key;
+      const el = document.getElementById('breath-warm-phrase');
+      if (!el) return;
+      el.style.opacity = '0';
+      setTimeout(() => {
+        el.textContent = text;
+        el.style.opacity = '1';
+      }, 170);
+    }
+
+    function initBreathCueSynth() {
+      if (pausaState.cueInitialized || typeof Tone === 'undefined') return;
+      try {
+        const reverb = new Tone.Reverb({ decay: 3.4, wet: 0.45 }).toDestination();
+        pausaState.cueSynth = new Tone.PolySynth(Tone.Synth, {
+          oscillator: { type: 'sine' },
+          envelope: { attack: 0.35, decay: 0.5, sustain: 0.15, release: 1.8 }
+        }).connect(reverb);
+        pausaState.cueSynth.volume.value = -20;
+        pausaState.cueInitialized = true;
+      } catch (e) {}
+    }
+
+    async function playBreathCue(type) {
+      if (!pausaState.soundEnabled || typeof Tone === 'undefined') return;
+      try {
+        await Tone.start();
+        initBreathCueSynth();
+        if (!pausaState.cueSynth) return;
+        const now = Tone.now();
+        if (type === 'inhale') {
+          pausaState.cueSynth.triggerAttackRelease(['C4', 'G4'], '1.4s', now);
+        } else if (type === 'exhale') {
+          pausaState.cueSynth.triggerAttackRelease(['A3', 'E4'], '2.0s', now);
+        } else if (type === 'complete') {
+          pausaState.cueSynth.triggerAttackRelease(['C4', 'E4', 'G4', 'C5'], '2.6s', now);
+        } else if (type === 'laugh') {
+          pausaState.cueSynth.triggerAttackRelease('E5', '0.18s', now);
+          pausaState.cueSynth.triggerAttackRelease('G5', '0.22s', now + 0.14);
+          pausaState.cueSynth.triggerAttackRelease('C6', '0.32s', now + 0.28);
+        }
+      } catch (e) {}
+    }
+
+    function triggerCharacterGentleLaugh(event) {
+      if (event && typeof event.stopPropagation === 'function') {
+        event.stopPropagation();
+      }
+      ensureBreathLoopRunning();
+      pausaState.laughStartTs = performance.now();
+      pausaState.waveSide = Math.random() > 0.5 ? 1 : -1;
+      characterPointer.tickleEnergy = 0;
+      if (pausaState.soundEnabled) {
+        playBreathCue('laugh');
+      }
+    }
+
+    function setBreathRhythm(rhythmKey) {
+      if (!PAUSA_CONFIG.rhythms[rhythmKey]) return;
+      pausaState.rhythm = rhythmKey;
+      const b46 = document.getElementById('rhythm-btn-46');
+      const b48 = document.getElementById('rhythm-btn-48');
+      if (b46 && b48) {
+        if (rhythmKey === '4-6') {
+          b46.className = 'px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-hbr-navy text-white border border-hbr-navy shadow-sm transition-all';
+          b48.className = 'px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-hbr-navy border border-hbr-platinumLight hover:bg-hbr-tealSoft transition-all';
+        } else {
+          b48.className = 'px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-hbr-navy text-white border border-hbr-navy shadow-sm transition-all';
+          b46.className = 'px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-hbr-navy border border-hbr-platinumLight hover:bg-hbr-tealSoft transition-all';
+        }
+      }
+    }
+
+    async function toggleBreathSound() {
+      pausaState.soundEnabled = !pausaState.soundEnabled;
+      const btn = document.getElementById('breath-sound-btn');
+      const label = document.getElementById('breath-sound-label');
+      const waves = document.getElementById('breath-sound-waves');
+      const muteX = document.getElementById('breath-sound-mute-x');
+
+      if (pausaState.soundEnabled) {
+        if (label) label.textContent = 'Sonido: On';
+        if (waves) waves.classList.remove('hidden');
+        if (muteX) muteX.classList.add('hidden');
+        if (btn) {
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.add('bg-hbr-tealSoft', 'border-hbr-teal/40');
+        }
+        // Activa también la música ambiental del Instituto HBR para una experiencia cálida
+        setAmbientDucking(pausaState.mode === 'guided' && !pausaState.isPaused);
+        if (!audioState.isPlaying) {
+          await startMusic(true);
+        }
+        playBreathCue('inhale');
+        showToast('Sonido respiratorio y música ambiental activados.');
+      } else {
+        if (label) label.textContent = 'Sonido: Off';
+        if (waves) waves.classList.add('hidden');
+        if (muteX) muteX.classList.remove('hidden');
+        if (btn) {
+          btn.setAttribute('aria-pressed', 'false');
+          btn.classList.remove('bg-hbr-tealSoft', 'border-hbr-teal/40');
+        }
+        setAmbientDucking(false);
+        if (audioState.isPlaying) {
+          stopMusicCompletely(true);
+        }
+        showToast('Sonido de pausa y música desactivados.');
+      }
+    }
+
+    function updateBreathControlsUI() {
+      const primaryLabel = document.getElementById('breath-primary-label');
+      const iconPlay = document.getElementById('breath-primary-icon-play');
+      const iconPause = document.getElementById('breath-primary-icon-pause');
+      const resetBtn = document.getElementById('breath-reset-btn');
+      const freeBtn = document.getElementById('breath-free-btn');
+      const freeLabel = document.getElementById('breath-free-label');
+      const rhythmRow = document.getElementById('breath-rhythm-row');
+      const phaseCounter = document.getElementById('breath-phase-counter');
+      const activePanel = document.getElementById('breath-active-panel');
+      const closingPanel = document.getElementById('breath-closing-panel');
+
+      if (pausaState.mode === 'closing') {
+        if (activePanel) activePanel.classList.add('hidden');
+        if (closingPanel) closingPanel.classList.remove('hidden');
+        if (phaseCounter) phaseCounter.classList.add('hidden');
+        return;
+      }
+
+      if (activePanel) activePanel.classList.remove('hidden');
+      if (closingPanel) closingPanel.classList.add('hidden');
+
+      if (pausaState.mode === 'idle') {
+        if (primaryLabel) primaryLabel.textContent = 'Iniciar pausa (3 min)';
+        if (iconPlay) iconPlay.classList.remove('hidden');
+        if (iconPause) iconPause.classList.add('hidden');
+        if (resetBtn) resetBtn.classList.add('hidden');
+        if (rhythmRow) rhythmRow.classList.remove('hidden');
+        if (phaseCounter) phaseCounter.classList.add('hidden');
+        if (freeLabel) freeLabel.textContent = 'Respira a tu ritmo';
+        if (freeBtn) freeBtn.classList.remove('bg-hbr-olive', 'text-white');
+      } else if (pausaState.mode === 'guided') {
+        if (primaryLabel) primaryLabel.textContent = pausaState.isPaused ? 'Continuar' : 'Pausar';
+        if (iconPlay) iconPlay.classList.toggle('hidden', !pausaState.isPaused);
+        if (iconPause) iconPause.classList.toggle('hidden', pausaState.isPaused);
+        if (resetBtn) resetBtn.classList.remove('hidden');
+        if (rhythmRow) rhythmRow.classList.remove('hidden');
+        if (phaseCounter) phaseCounter.classList.remove('hidden');
+        if (freeLabel) freeLabel.textContent = 'Respira a tu ritmo';
+        if (freeBtn) freeBtn.classList.remove('bg-hbr-olive', 'text-white');
+      } else if (pausaState.mode === 'free') {
+        if (primaryLabel) primaryLabel.textContent = 'Iniciar pausa (3 min)';
+        if (iconPlay) iconPlay.classList.remove('hidden');
+        if (iconPause) iconPause.classList.add('hidden');
+        if (resetBtn) resetBtn.classList.remove('hidden');
+        if (rhythmRow) rhythmRow.classList.add('hidden');
+        if (phaseCounter) phaseCounter.classList.add('hidden');
+        if (freeLabel) freeLabel.textContent = 'Salir de ritmo libre';
+        if (freeBtn) freeBtn.classList.add('bg-hbr-olive', 'text-white');
+      }
+    }
+
+    function handleBreathPrimaryAction() {
+      ensureBreathLoopRunning();
+      if (pausaState.mode === 'idle' || pausaState.mode === 'free' || pausaState.mode === 'closing') {
+        pausaState.mode = 'guided';
+        pausaState.isPaused = false;
+        pausaState.elapsedMs = 0;
+        pausaState.lastPhaseKey = '';
+        pausaState.lastPhraseKey = '';
+        pausaState.lastFrameTs = performance.now();
+        setAmbientDucking(pausaState.soundEnabled);
+        updateBreathControlsUI();
+        if (pausaState.soundEnabled) playBreathCue('inhale');
+      } else if (pausaState.mode === 'guided') {
+        pausaState.isPaused = !pausaState.isPaused;
+        pausaState.lastFrameTs = performance.now();
+        setAmbientDucking(pausaState.soundEnabled && !pausaState.isPaused);
+        updateBreathControlsUI();
+      }
+    }
+
+    function toggleFreeBreathingMode() {
+      ensureBreathLoopRunning();
+      if (pausaState.mode === 'free') {
+        resetPausaGuiada();
+        return;
+      }
+      pausaState.mode = 'free';
+      pausaState.isPaused = false;
+      pausaState.freeElapsedMs = 0;
+      pausaState.lastPhaseKey = '';
+      pausaState.lastPhraseKey = '';
+      pausaState.lastFrameTs = performance.now();
+      setAmbientDucking(false);
+
+      const badge = document.getElementById('breath-moment-badge');
+      const clock = document.getElementById('breath-clock-badge');
+      const instr = document.getElementById('breath-instruction-text');
+      const pill = document.getElementById('breath-pill-text');
+      if (badge) badge.textContent = 'Modo libre · Sin conteo';
+      if (clock) clock.textContent = 'Libre';
+      if (instr) instr.textContent = 'Respira de manera natural, a tu propio ritmo. Sin relojes ni conteos: simplemente acompaña el movimiento.';
+      if (pill) pill.textContent = 'Respira conmigo';
+      setBreathPhrase('free', '«No tienes que sostenerlo todo ahora»');
+      updateBreathControlsUI();
+    }
+
+    function resetPausaGuiada() {
+      pausaState.mode = 'idle';
+      pausaState.isPaused = false;
+      pausaState.elapsedMs = 0;
+      pausaState.freeElapsedMs = 0;
+      pausaState.lastPhaseKey = '';
+      pausaState.lastPhraseKey = '';
+      setAmbientDucking(false);
+
+      const badge = document.getElementById('breath-moment-badge');
+      const clock = document.getElementById('breath-clock-badge');
+      const instr = document.getElementById('breath-instruction-text');
+      const pill = document.getElementById('breath-pill-text');
+      const affirm = document.getElementById('breath-closing-affirmation');
+      if (badge) badge.textContent = 'Preparación breve · 3 minutos';
+      if (clock) clock.textContent = '03:00';
+      if (instr) instr.textContent = 'Acomoda tu postura, suelta los hombros y elige si deseas una pausa guiada antes de iniciar tu conversación.';
+      if (pill) pill.textContent = 'Respira conmigo';
+      if (affirm) affirm.classList.add('hidden');
+      document.querySelectorAll('.closing-feeling-btn').forEach((b) => {
+        b.classList.remove('bg-hbr-navy', 'text-white', 'border-hbr-navy');
+      });
+      setBreathPhrase('idle', '«Llega a tu ritmo»');
+      updateBreathControlsUI();
+      ensureBreathLoopRunning();
+    }
+
+    function selectClosingFeeling(buttonEl) {
+      document.querySelectorAll('.closing-feeling-btn').forEach((b) => {
+        b.classList.remove('bg-hbr-navy', 'text-white', 'border-hbr-navy');
+      });
+      if (buttonEl) {
+        buttonEl.classList.add('bg-hbr-navy', 'text-white', 'border-hbr-navy');
+      }
+      const affirm = document.getElementById('breath-closing-affirmation');
+      if (affirm) affirm.classList.remove('hidden');
+    }
+
+    function goToChatSession() {
+      if (pausaState.mode === 'guided' && !pausaState.isPaused) {
+        pausaState.isPaused = true;
+        setAmbientDucking(false);
+        updateBreathControlsUI();
+      }
+      scrollToSection('santuario-chat');
+    }
+
+    /* Helper de transformaciones SVG con pivote exacto (infalible en Chrome, Safari y Google Sites) */
+    function setSvgTransform(el, cx, cy, tx, ty, sx, sy, rotDeg) {
+      if (!el) return;
+      const t = `translate(${(cx + tx).toFixed(2)} ${(cy + ty).toFixed(2)}) rotate(${rotDeg.toFixed(2)}) scale(${sx.toFixed(4)} ${sy.toFixed(4)}) translate(${(-cx).toFixed(2)} ${(-cy).toFixed(2)})`;
+      el.setAttribute('transform', t);
+    }
+
+    function getCurrentGuidedMoment(elapsedMs) {
+      if (elapsedMs < PAUSA_CONFIG.landingMs) {
+        return { key: 'landing', label: 'Momento 1 de 3 · Aterrizaje', localMs: elapsedMs };
+      }
+      if (elapsedMs < PAUSA_CONFIG.landingMs + PAUSA_CONFIG.regulationMs) {
+        return { key: 'regulation', label: 'Momento 2 de 3 · Regulación', localMs: elapsedMs - PAUSA_CONFIG.landingMs };
+      }
+      return {
+        key: 'integration',
+        label: 'Momento 3 de 3 · Integración',
+        localMs: elapsedMs - (PAUSA_CONFIG.landingMs + PAUSA_CONFIG.regulationMs)
+      };
+    }
+
+    function renderCharacterFrame(p) {
+      const reduced = prefersReducedMotion();
+      const m = reduced ? 0.25 : 1;
+
+      const auraOuter = document.getElementById('breath-aura-outer');
+      const auraInner = document.getElementById('breath-aura-inner');
+      const exhaleAura = document.getElementById('breath-exhale-aura');
+      const spiral = document.getElementById('breath-logo-spiral');
+      const ring = document.getElementById('breath-progress-ring');
+      const torso = document.getElementById('figure-torso-group');
+      const lungs = document.getElementById('figure-lungs-group');
+      const armL = document.getElementById('figure-arm-left');
+      const armR = document.getElementById('figure-arm-right');
+      const head = document.getElementById('figure-head-group');
+      const waveIn = document.getElementById('breath-wave-in');
+      const waveOut = document.getElementById('breath-wave-out');
+
+      const eyesClosed = document.getElementById('face-eyes-closed');
+      const eyesOpen = document.getElementById('face-eyes-open');
+      const eyesHappy = document.getElementById('face-eyes-happy');
+      const pupils = document.getElementById('figure-pupils');
+      const mouthCalm = document.getElementById('face-mouth-calm');
+      const mouthLaugh = document.getElementById('face-mouth-laugh');
+      const cheekL = document.getElementById('face-cheek-left');
+      const cheekR = document.getElementById('face-cheek-right');
+      const sparkles = document.getElementById('figure-laugh-sparkles');
+
+      const b = p.breath;             // 0..1 expansión pulmonar
+      const laugh = p.laughAmount;    // 0..1 intensidad de risa tierna
+      const bounce = p.laughBounce;   // oscilación rítmica de la risita
+      const hover = p.hoverBlend;     // 0..1 atención al cursor/toque
+
+      // 1. Anillo de progreso
+      if (ring) {
+        const offset = PAUSA_CONFIG.ringCircumference * (1 - Math.max(0, Math.min(1, p.progress)));
+        ring.setAttribute('stroke-dashoffset', offset.toFixed(2));
+      }
+
+      // 2. Auras y espiral HBR
+      setSvgTransform(auraOuter, 160, 160, 0, 0, 1 + b * 0.1 * m, 1 + b * 0.1 * m, 0);
+      setSvgTransform(auraInner, 160, 160, 0, 0, 1 + b * 0.045 * m, 1 + b * 0.045 * m, 0);
+      setSvgTransform(spiral, 160, 160, 0, 0, 1 + b * 0.05 * m, 1 + b * 0.05 * m, p.spiralAngle);
+
+      if (exhaleAura) {
+        const exP = p.exhaleAuraProgress;
+        if (exP > 0.01) {
+          exhaleAura.setAttribute('opacity', (Math.sin(exP * Math.PI) * 0.72).toFixed(3));
+          setSvgTransform(exhaleAura, 160, 164, 0, 0, 0.96 + exP * 0.32 * m, 0.96 + exP * 0.32 * m, 0);
+        } else {
+          exhaleAura.setAttribute('opacity', '0');
+        }
+      }
+
+      // 3. Pecho, torso y pulmones luminosos
+      const chestScaleX = 1 + (b * 0.055 + laugh * 0.018) * m;
+      const chestScaleY = 1 + (b * 0.068 + laugh * 0.024) * m;
+      const torsoTy = (-b * 3.8 - laugh * (2.5 + bounce * 2.2)) * m;
+      setSvgTransform(torso, 160, 224, 0, torsoTy, chestScaleX, chestScaleY, 0);
+
+      if (lungs) {
+        lungs.setAttribute('opacity', (0.48 + b * 0.45 + laugh * 0.12).toFixed(3));
+        setSvgTransform(lungs, 160, 190, 0, 0, 0.9 + b * 0.24 * m, 0.9 + b * 0.24 * m, 0);
+      }
+
+      // 4. Brazos (elevación suave al inspirar + saludo amigable + alegría al reír)
+      const leftWaveRot = p.waveLeftBlend * (28 + Math.sin(p.timeSec * 8.5) * 14);
+      const rightWaveRot = -p.waveRightBlend * (28 + Math.sin(p.timeSec * 8.5) * 14);
+      const laughArmL = laugh * (14 + bounce * 10);
+      const laughArmR = -laugh * (14 + bounce * 10);
+      const breathArmL = b * 4.5;
+      const breathArmR = -b * 4.5;
+
+      setSvgTransform(armL, 136, 166, 0, -b * 2.2 * m, 1, 1, (breathArmL + leftWaveRot + laughArmL) * m);
+      setSvgTransform(armR, 184, 166, 0, -b * 2.2 * m, 1, 1, (breathArmR + rightWaveRot + laughArmR) * m);
+
+      // 5. Cabeza (acompaña respiración, sigue suavemente el cursor, se inclina alegre al reír)
+      const headTy = (-b * 4.2 - laugh * (3.2 + bounce * 2.6)) * m;
+      const headTx = (p.lookX * 3.4 * hover) * m;
+      const headRot = (p.lookX * 6.5 * hover + laugh * Math.sin(p.timeSec * 12) * 5.5 * p.waveSide + p.spontaneousTilt) * m;
+      setSvgTransform(head, 160, 146, headTx, headTy, 1, 1, headRot);
+
+      // 6. Ondas de aire al inhalar / exhalar
+      if (waveIn) waveIn.setAttribute('opacity', (p.inhaleWaveOpacity * m).toFixed(3));
+      if (waveOut) waveOut.setAttribute('opacity', (p.exhaleWaveOpacity * m).toFixed(3));
+
+      // 7. Expresiones faciales (risa tierna > curiosidad con cursor > calma respiratoria)
+      const isLaughing = laugh > 0.08;
+      const showOpenEyes = !isLaughing && hover > 0.2 && !p.isBlinking;
+
+      if (eyesHappy) eyesHappy.setAttribute('opacity', isLaughing ? '1' : '0');
+      if (eyesOpen) eyesOpen.setAttribute('opacity', showOpenEyes ? Math.min(1, hover * 1.25).toFixed(2) : '0');
+      if (eyesClosed) eyesClosed.setAttribute('opacity', (!isLaughing && !showOpenEyes) ? '1' : '0');
+
+      if (pupils) {
+        const px = (p.lookX * 2.3).toFixed(2);
+        const py = (p.lookY * 1.9).toFixed(2);
+        pupils.setAttribute('transform', `translate(${px} ${py})`);
+      }
+
+      if (mouthLaugh) mouthLaugh.setAttribute('opacity', isLaughing ? Math.min(1, laugh * 1.4).toFixed(2) : '0');
+      if (mouthCalm) mouthCalm.setAttribute('opacity', isLaughing ? '0' : '1');
+
+      const cheekOp = (0.30 + laugh * 0.45 + hover * 0.14).toFixed(2);
+      if (cheekL) cheekL.setAttribute('opacity', cheekOp);
+      if (cheekR) cheekR.setAttribute('opacity', cheekOp);
+
+      if (sparkles) {
+        if (isLaughing) {
+          sparkles.setAttribute('opacity', Math.min(1, laugh * 1.25).toFixed(2));
+          setSvgTransform(sparkles, 160, 108, 0, -laugh * 8 * m, 0.92 + laugh * 0.16, 0.92 + laugh * 0.16, 0);
+        } else {
+          sparkles.setAttribute('opacity', '0');
+        }
+      }
+    }
+
+    function pausaAnimationTick(nowTs) {
+      const clockNow = performance.now();
+      const dtMs = Math.min(100, Math.max(0, clockNow - (pausaState.lastFrameTs || clockNow)));
+      pausaState.lastFrameTs = clockNow;
+      const timeSec = clockNow / 1000;
+
+      // Suavizado de interacción con cursor/dedo y disipación de cosquillas
+      const isActiveGuided = pausaState.mode === 'guided' && !pausaState.isPaused;
+      if (characterPointer.touchHoldUntilTs > 0 && clockNow > characterPointer.touchHoldUntilTs && (clockNow - characterPointer.lastTouchTs) < 5000) {
+        characterPointer.isHovering = false;
+        characterPointer.targetX = 0;
+        characterPointer.targetY = 0;
+        characterPointer.touchHoldUntilTs = 0;
+      }
+
+      const isInteracting = characterPointer.isHovering || clockNow < characterPointer.touchHoldUntilTs;
+      const hoverTarget = isInteracting ? (isActiveGuided ? 0.25 : 1) : 0;
+      characterPointer.hoverBlend += (hoverTarget - characterPointer.hoverBlend) * 0.15;
+      characterPointer.smoothX += (characterPointer.targetX - characterPointer.smoothX) * 0.17;
+      characterPointer.smoothY += (characterPointer.targetY - characterPointer.smoothY) * 0.17;
+      characterPointer.tickleEnergy = Math.max(0, characterPointer.tickleEnergy - 0.52);
+
+      // Saludo amigable cuando el puntero o dedo se acerca a un costado
+      const waveLeftTarget = (!isActiveGuided && isInteracting && characterPointer.smoothX < -0.2) ? 1 : 0;
+      const waveRightTarget = (!isActiveGuided && isInteracting && characterPointer.smoothX > 0.2) ? 1 : 0;
+      characterPointer.waveLeftBlend += (waveLeftTarget - characterPointer.waveLeftBlend) * 0.15;
+      characterPointer.waveRightBlend += (waveRightTarget - characterPointer.waveRightBlend) * 0.15;
+
+      // Parpadeo natural al mirar con curiosidad
+      if (!characterPointer.nextBlinkTs) characterPointer.nextBlinkTs = clockNow + 2600;
+      if (clockNow >= characterPointer.nextBlinkTs) {
+        characterPointer.blinkEndTs = clockNow + 140;
+        characterPointer.nextBlinkTs = clockNow + 2800 + Math.random() * 2400;
+      }
+      const isBlinking = clockNow < characterPointer.blinkEndTs;
+
+      // Cálculo de risa tierna
+      let laughAmount = 0;
+      let laughBounce = 0;
+      if (pausaState.laughStartTs > 0) {
+        const laughElapsed = clockNow - pausaState.laughStartTs;
+        if (laughElapsed < pausaState.laughDurationMs) {
+          const t = laughElapsed / pausaState.laughDurationMs;
+          laughAmount = Math.sin(t * Math.PI);
+          laughBounce = Math.abs(Math.sin(t * Math.PI * 5.5));
+        } else {
+          pausaState.laughStartTs = 0;
+        }
+      }
+
+      // Valores base del cuadro respiratorio
+      let breath = 0.5 - 0.5 * Math.cos((timeSec * Math.PI * 2) / 7.6);
+      let progress = 0;
+      let exhaleAuraProgress = 0;
+      let inhaleWaveOpacity = 0;
+      let exhaleWaveOpacity = 0;
+      let spontaneousTilt = 0;
+      let spiralAngle = (timeSec * 3.5) % 360;
+
+      const momentBadge = document.getElementById('breath-moment-badge');
+      const clockBadge = document.getElementById('breath-clock-badge');
+      const phaseCounter = document.getElementById('breath-phase-counter');
+      const instrText = document.getElementById('breath-instruction-text');
+      const pillText = document.getElementById('breath-pill-text');
+
+      if (pausaState.mode === 'guided') {
+        if (!pausaState.isPaused) {
+          pausaState.elapsedMs += dtMs;
+        }
+
+        if (pausaState.elapsedMs >= PAUSA_CONFIG.totalMs) {
+          pausaState.elapsedMs = PAUSA_CONFIG.totalMs;
+          pausaState.mode = 'closing';
+          pausaState.isPaused = false;
+          setAmbientDucking(false);
+          if (clockBadge) clockBadge.textContent = '00:00';
+          if (momentBadge) momentBadge.textContent = 'Pausa completada';
+          if (pillText) pillText.textContent = 'Respira conmigo';
+          if (pausaState.soundEnabled) playBreathCue('complete');
+          updateBreathControlsUI();
+        } else {
+          progress = pausaState.elapsedMs / PAUSA_CONFIG.totalMs;
+          if (clockBadge) clockBadge.textContent = formatClockMMSS(PAUSA_CONFIG.totalMs - pausaState.elapsedMs);
+
+          const moment = getCurrentGuidedMoment(pausaState.elapsedMs);
+          if (momentBadge) momentBadge.textContent = moment.label;
+
+          if (moment.key === 'landing') {
+            // 0:00 - 0:30 Aterrizaje natural suave (ciclo ~7.5s)
+            const cycleMs = 7500;
+            const localPos = moment.localMs % cycleMs;
+            const inhaleMs = 3500;
+            if (localPos < inhaleMs) {
+              const pIn = localPos / inhaleMs;
+              breath = 0.5 - 0.5 * Math.cos(pIn * Math.PI);
+              inhaleWaveOpacity = Math.sin(pIn * Math.PI) * 0.45;
+              const rem = Math.ceil((inhaleMs - localPos) / 1000);
+              if (phaseCounter) phaseCounter.textContent = `Aterrizaje · Inhala ${rem}s`;
+              if (pillText) pillText.textContent = `Inhala suave · ${rem}s`;
+              if (pausaState.lastPhaseKey !== 'land-in') {
+                pausaState.lastPhaseKey = 'land-in';
+                if (pausaState.soundEnabled && !pausaState.isPaused) playBreathCue('inhale');
+              }
+            } else {
+              const pOut = (localPos - inhaleMs) / (cycleMs - inhaleMs);
+              breath = 0.5 + 0.5 * Math.cos(pOut * Math.PI);
+              exhaleAuraProgress = pOut * 0.7;
+              exhaleWaveOpacity = Math.sin(pOut * Math.PI) * 0.45;
+              const rem = Math.ceil((cycleMs - localPos) / 1000);
+              if (phaseCounter) phaseCounter.textContent = `Aterrizaje · Exhala ${rem}s`;
+              if (pillText) pillText.textContent = `Suelta despacio · ${rem}s`;
+              if (pausaState.lastPhaseKey !== 'land-out') {
+                pausaState.lastPhaseKey = 'land-out';
+                if (pausaState.soundEnabled && !pausaState.isPaused) playBreathCue('exhale');
+              }
+            }
+
+            setBreathPhrase('land', '«Llega a tu ritmo»');
+            if (instrText) {
+              instrText.textContent = moment.localMs < 15000
+                ? 'Siente el apoyo de tu cuerpo en la silla y deja caer suavemente tus hombros.'
+                : 'No hace falta forzar nada. Permite que tu respiración encuentre un ritmo cómodo.';
+            }
+          } else if (moment.key === 'regulation') {
+            // 0:30 - 2:30 Regulación (exhalación prolongada 4-6 o 4-8)
+            const r = PAUSA_CONFIG.rhythms[pausaState.rhythm] || PAUSA_CONFIG.rhythms['4-6'];
+            const cycleMs = r.inhaleMs + r.exhaleMs;
+            const localPos = moment.localMs % cycleMs;
+            const cycleNum = Math.floor(moment.localMs / cycleMs);
+
+            if (localPos < r.inhaleMs) {
+              const pIn = localPos / r.inhaleMs;
+              breath = 0.5 - 0.5 * Math.cos(pIn * Math.PI);
+              inhaleWaveOpacity = Math.sin(pIn * Math.PI) * 0.85;
+              const rem = Math.max(1, Math.ceil((r.inhaleMs - localPos) / 1000));
+              if (phaseCounter) phaseCounter.textContent = `Inhala · ${rem}s`;
+              if (pillText) pillText.textContent = `Inhala · ${rem}s`;
+              if (instrText) instrText.textContent = 'Inspira suavemente por la nariz, sintiendo cómo se expande tu pecho sin esfuerzo.';
+              setBreathPhrase(`reg-in-${cycleNum % 2}`, cycleNum % 2 === 0 ? '«Toma aire sin forzar...»' : '«Llega a tu ritmo»');
+              if (pausaState.lastPhaseKey !== `reg-in-${cycleNum}`) {
+                pausaState.lastPhaseKey = `reg-in-${cycleNum}`;
+                if (pausaState.soundEnabled && !pausaState.isPaused) playBreathCue('inhale');
+              }
+            } else {
+              const pOut = (localPos - r.inhaleMs) / r.exhaleMs;
+              breath = 0.5 + 0.5 * Math.cos(pOut * Math.PI);
+              exhaleAuraProgress = pOut;
+              exhaleWaveOpacity = Math.sin(pOut * Math.PI) * 0.85;
+              const rem = Math.max(1, Math.ceil((cycleMs - localPos) / 1000));
+              if (phaseCounter) phaseCounter.textContent = `Exhala · ${rem}s`;
+              if (pillText) pillText.textContent = `Exhala · ${rem}s`;
+              if (instrText) instrText.textContent = 'Suelta el aire despacio y de forma prolongada, aflojando mandíbula y hombros.';
+              setBreathPhrase(`reg-out-${cycleNum % 2}`, cycleNum % 2 === 0 ? '«Suelta despacio...»' : '«No tienes que sostenerlo todo ahora»');
+              if (pausaState.lastPhaseKey !== `reg-out-${cycleNum}`) {
+                pausaState.lastPhaseKey = `reg-out-${cycleNum}`;
+                if (pausaState.soundEnabled && !pausaState.isPaused) playBreathCue('exhale');
+              }
+            }
+          } else {
+            // 2:30 - 3:00 Integración
+            const fadeActivity = Math.max(0.25, 1 - (moment.localMs / PAUSA_CONFIG.integrationMs) * 0.65);
+            const cycleMs = 8500;
+            const localPos = moment.localMs % cycleMs;
+            breath = (0.5 - 0.5 * Math.cos((localPos / cycleMs) * Math.PI * 2)) * fadeActivity;
+            if (phaseCounter) phaseCounter.textContent = 'Integración · Ritmo natural';
+            if (pillText) pillText.textContent = 'Ya estás aquí';
+            setBreathPhrase('integ', '«Ya estás aquí»');
+            if (instrText) {
+              instrText.textContent = 'Deja que tu respiración vuelva a su ritmo natural y nota cómo se siente tu cuerpo antes de comenzar.';
+            }
+          }
+        }
+      } else if (pausaState.mode === 'free') {
+        pausaState.freeElapsedMs += dtMs;
+        const cycleSec = 8.4;
+        const phase = (pausaState.freeElapsedMs / 1000) % cycleSec;
+        breath = 0.5 - 0.5 * Math.cos((phase / cycleSec) * Math.PI * 2);
+        spontaneousTilt = Math.sin(timeSec * 0.65) * 3.5;
+        progress = 0;
+      } else {
+        // Reposo o cierre: respiración ambiental tranquila y viva
+        progress = pausaState.mode === 'closing' ? 1 : 0;
+        breath = 0.35 + 0.35 * (0.5 - 0.5 * Math.cos((timeSec * Math.PI * 2) / 7.2));
+      }
+
+      renderCharacterFrame({
+        breath,
+        progress,
+        exhaleAuraProgress,
+        inhaleWaveOpacity,
+        exhaleWaveOpacity,
+        spiralAngle,
+        timeSec,
+        laughAmount,
+        laughBounce,
+        hoverBlend: characterPointer.hoverBlend,
+        lookX: characterPointer.smoothX,
+        lookY: characterPointer.smoothY,
+        waveLeftBlend: characterPointer.waveLeftBlend,
+        waveRightBlend: characterPointer.waveRightBlend,
+        waveSide: pausaState.waveSide,
+        isBlinking,
+        spontaneousTilt
+      });
+
+      pausaState.rafId = requestAnimationFrame(pausaAnimationTick);
+    }
+
+    function initCharacterPointerInteractions() {
+      if (characterPointer.initialized) return;
+      const stage = document.getElementById('breath-stage');
+      if (!stage) return;
+      characterPointer.initialized = true;
+
+      const updateRelativeCoords = (clientX, clientY, isTouch = false) => {
+        ensureBreathLoopRunning();
+        const rect = stage.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const nx = ((clientX - rect.left) / rect.width) * 2 - 1;
+        const ny = ((clientY - rect.top) / rect.height) * 2 - 1;
+        characterPointer.targetX = Math.max(-1, Math.min(1, nx));
+        characterPointer.targetY = Math.max(-1, Math.min(1, ny));
+
+        // Detector de cosquillas: si mueves rápido el mouse o el dedo sobre el personaje, se ríe
+        if (characterPointer.lastMoveX !== null && characterPointer.lastMoveY !== null) {
+          const dist = Math.hypot(clientX - characterPointer.lastMoveX, clientY - characterPointer.lastMoveY);
+          const nearBody = Math.abs(nx) < 0.82 && ny > -0.72 && ny < 0.84;
+          if (nearBody && dist > (isTouch ? 4 : 6)) {
+            characterPointer.tickleEnergy = Math.min(120, characterPointer.tickleEnergy + dist * (isTouch ? 0.72 : 0.48));
+            const now = performance.now();
+            if (characterPointer.tickleEnergy >= 68 && (now - characterPointer.lastTickleLaughTs) > 2100) {
+              characterPointer.lastTickleLaughTs = now;
+              triggerCharacterGentleLaugh();
+            }
+          }
+        }
+        characterPointer.lastMoveX = clientX;
+        characterPointer.lastMoveY = clientY;
+      };
+
+      // Mouse (desktop y Google Sites)
+      stage.addEventListener('mouseenter', (e) => {
+        if (performance.now() - characterPointer.lastTouchTs < 600) return;
+        characterPointer.isHovering = true;
+        updateRelativeCoords(e.clientX, e.clientY, false);
+      });
+
+      stage.addEventListener('mousemove', (e) => {
+        if (performance.now() - characterPointer.lastTouchTs < 600) return;
+        characterPointer.isHovering = true;
+        updateRelativeCoords(e.clientX, e.clientY, false);
+      });
+
+      stage.addEventListener('mouseleave', () => {
+        characterPointer.isHovering = false;
+        characterPointer.targetX = 0;
+        characterPointer.targetY = 0;
+        characterPointer.lastMoveX = null;
+        characterPointer.lastMoveY = null;
+      });
+
+      // Táctil dedicado (celulares y tablets)
+      stage.addEventListener('touchstart', (e) => {
+        if (e.target && e.target.closest && e.target.closest('#breath-pill-btn')) return;
+        const touch = e.touches && e.touches[0];
+        if (!touch) return;
+        characterPointer.lastTouchTs = performance.now();
+        characterPointer.isHovering = true;
+        characterPointer.touchHoldUntilTs = performance.now() + 1400;
+        characterPointer.lastMoveX = touch.clientX;
+        characterPointer.lastMoveY = touch.clientY;
+        updateRelativeCoords(touch.clientX, touch.clientY, true);
+      }, { passive: true });
+
+      stage.addEventListener('touchmove', (e) => {
+        if (e.target && e.target.closest && e.target.closest('#breath-pill-btn')) return;
+        const touch = e.touches && e.touches[0];
+        if (!touch) return;
+        characterPointer.lastTouchTs = performance.now();
+        characterPointer.isHovering = true;
+        characterPointer.touchHoldUntilTs = performance.now() + 1200;
+        updateRelativeCoords(touch.clientX, touch.clientY, true);
+      }, { passive: true });
+
+      const finishTouch = () => {
+        characterPointer.lastTouchTs = performance.now();
+        characterPointer.lastMoveX = null;
+        characterPointer.lastMoveY = null;
+        characterPointer.touchHoldUntilTs = performance.now() + 900;
+      };
+      stage.addEventListener('touchend', finishTouch, { passive: true });
+      stage.addEventListener('touchcancel', finishTouch, { passive: true });
+
+      // Clic o toque directo sobre el personaje -> risa tierna
+      stage.addEventListener('click', (e) => {
+        if (e.target && e.target.closest && e.target.closest('#breath-pill-btn')) return;
+        triggerCharacterGentleLaugh();
+      });
+    }
+
+    /* -------------------------------------------------------------------------
+     * 4. MODALIDADES DEL CHATBOT (Normal / Enfoque sin recargar iframe)
+     *    + ADAPTACIÓN INTELIGENTE AL TECLADO MÓVIL Y BARRA FIJA
+     * ------------------------------------------------------------------------- */
+    let currentChatMode = 'normal';
+    let baselineViewportHeight = window.innerHeight;
+    let isHeaderHidden = false;
+
+    function toggleHeaderBar(forceVisible) {
+      const header = document.getElementById('hbr-main-header');
+      const showTab = document.getElementById('hbr-header-show-tab');
+      if (!header) return;
+
+      const shouldShow = typeof forceVisible === 'boolean' ? forceVisible : isHeaderHidden;
+      isHeaderHidden = !shouldShow;
+
+      if (isHeaderHidden) {
+        closeMusicMenu();
+        header.classList.add('is-header-hidden');
+        if (showTab) {
+          showTab.classList.remove('hidden');
+          showTab.classList.add('inline-flex');
+        }
+      } else {
+        header.classList.remove('is-header-hidden');
+        if (showTab) {
+          showTab.classList.add('hidden');
+          showTab.classList.remove('inline-flex');
+        }
+      }
+      syncHeaderHeight();
+    }
+
+    function setChatMode(mode) {
+      const card = document.getElementById('dify-card-container');
+      const btnNormal = document.getElementById('mode-btn-normal');
+      const btnFocus = document.getElementById('mode-btn-focus');
+      const exitBtn = document.getElementById('chat-focus-exit-btn');
+      const focusMusicBtn = document.getElementById('chat-focus-music-btn');
+      const infoBanner = document.getElementById('dify-info-banner');
+      const subtitle = document.getElementById('dify-header-subtitle');
+
+      if (!card) return;
+      currentChatMode = mode;
+
+      if (mode === 'focus') {
+        card.classList.add('is-chat-focus');
+        document.body.style.overflow = 'hidden';
+        if (btnFocus) {
+          btnFocus.classList.add('bg-white', 'text-hbr-navy', 'font-semibold');
+          btnFocus.classList.remove('text-white/90', 'font-medium');
+        }
+        if (btnNormal) {
+          btnNormal.classList.remove('bg-white', 'text-hbr-navy', 'font-semibold');
+          btnNormal.classList.add('text-white/90', 'font-medium');
+        }
+        if (exitBtn) {
+          exitBtn.classList.remove('hidden');
+          exitBtn.classList.add('inline-flex');
+        }
+        if (focusMusicBtn) {
+          focusMusicBtn.classList.remove('hidden');
+          focusMusicBtn.classList.add('inline-flex');
+        }
+        if (infoBanner) infoBanner.classList.add('hidden');
+        if (subtitle) subtitle.classList.add('hidden');
+        syncVisualViewport();
+        showToast('Modo Enfoque activado sin perder tu conversación.');
+      } else {
+        card.classList.remove('is-chat-focus');
+        card.style.height = '';
+        card.style.top = '';
+        document.body.style.overflow = '';
+        if (btnNormal) {
+          btnNormal.classList.add('bg-white', 'text-hbr-navy', 'font-semibold');
+          btnNormal.classList.remove('text-white/90', 'font-medium');
+        }
+        if (btnFocus) {
+          btnFocus.classList.remove('bg-white', 'text-hbr-navy', 'font-semibold');
+          btnFocus.classList.add('text-white/90', 'font-medium');
+        }
+        if (exitBtn) {
+          exitBtn.classList.add('hidden');
+          exitBtn.classList.remove('inline-flex');
+        }
+        if (focusMusicBtn) {
+          focusMusicBtn.classList.add('hidden');
+          focusMusicBtn.classList.remove('inline-flex');
+        }
+        if (infoBanner) infoBanner.classList.remove('hidden');
+        if (subtitle) subtitle.classList.remove('hidden');
+        syncVisualViewport();
+      }
+    }
+
+    function syncHeaderHeight() {
+      const header = document.getElementById('hbr-main-header');
+      const spacer = document.getElementById('hbr-header-spacer');
+      if (!header) return;
+      if (isHeaderHidden) {
+        document.documentElement.style.setProperty('--hbr-header-height', '16px');
+        if (spacer) spacer.style.height = '0px';
+        return;
+      }
+      const h = Math.ceil(header.getBoundingClientRect().height);
+      if (h > 0) {
+        document.documentElement.style.setProperty('--hbr-header-height', `${h}px`);
+        if (spacer) spacer.style.height = `${h}px`;
+      }
+    }
+
+    function syncVisualViewport() {
+      const vv = window.visualViewport;
+      const card = document.getElementById('dify-card-container');
+      const iframeBox = document.getElementById('dify-iframe-box');
+      const infoBanner = document.getElementById('dify-info-banner');
+
+      if (!vv || !card || !iframeBox) return;
+
+      const isTouchDevice = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+      const viewportH = vv.height;
+      const keyboardOpen = isTouchDevice && window.innerWidth < 1024 && (baselineViewportHeight - viewportH > 140);
+
+      if (currentChatMode === 'focus') {
+        card.style.height = `${Math.round(viewportH)}px`;
+        card.style.top = `${Math.round(vv.offsetTop || 0)}px`;
+        return;
+      }
+
+      if (keyboardOpen) {
+        const headerH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hbr-header-height'), 10) || 72;
+        const availableForChat = Math.max(250, Math.round(viewportH - headerH - 64));
+        iframeBox.style.height = `${availableForChat}px`;
+        iframeBox.style.minHeight = '240px';
+        if (infoBanner) infoBanner.classList.add('hidden');
+      } else {
+        iframeBox.style.height = '';
+        iframeBox.style.minHeight = '';
+        if (infoBanner) infoBanner.classList.remove('hidden');
+        if (viewportH > baselineViewportHeight) {
+          baselineViewportHeight = viewportH;
+        }
+      }
+    }
+
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', syncVisualViewport);
+      window.visualViewport.addEventListener('scroll', syncVisualViewport);
+    }
+
+    window.addEventListener('resize', () => {
+      syncHeaderHeight();
+      if (!window.visualViewport || window.innerHeight > baselineViewportHeight) {
+        baselineViewportHeight = window.innerHeight;
+      }
+      syncVisualViewport();
+    });
+
+    /* -------------------------------------------------------------------------
+     * 5. NAVEGACIÓN SUAVE, PERSIANAS PLEGABLES, FAQ, MODALES Y TOAST
+     * ------------------------------------------------------------------------- */
+    function scrollToSection(sectionId, event) {
+      if (event) event.preventDefault();
+      const target = document.getElementById(sectionId);
+      if (!target) return;
+      const headerH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hbr-header-height'), 10) || 76;
+      const y = target.getBoundingClientRect().top + window.scrollY - headerH - 12;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    }
+
+    function toggleBlind(sectionId, forceOpen = false) {
+      const container = document.getElementById(sectionId);
+      if (!container) return;
+      const trigger = container.querySelector('.blind-trigger');
+      const content = container.querySelector('.blind-content');
+      if (!trigger || !content) return;
+
+      const isCurrentlyOpen = content.getAttribute('data-open') === 'true';
+      const nextOpen = forceOpen ? true : !isCurrentlyOpen;
+      content.setAttribute('data-open', nextOpen ? 'true' : 'false');
+      trigger.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+    }
+
+    function openAndScrollToBlind(sectionId) {
+      toggleBlind(sectionId, true);
+      setTimeout(() => {
+        scrollToSection(sectionId);
+      }, 90);
+    }
+
+    function toggleFaq(button) {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector('svg');
+      if (!content) return;
+      const isHidden = content.classList.contains('hidden');
+      content.classList.toggle('hidden', !isHidden);
+      if (icon) icon.classList.toggle('rotate-180', isHidden);
+    }
+
+    function openCrisisModal() {
+      const modal = document.getElementById('crisis-modal');
+      if (modal) modal.classList.remove('hidden');
+    }
+
+    function closeCrisisModal() {
+      const modal = document.getElementById('crisis-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function openContinuityModal() {
+      const modal = document.getElementById('continuity-modal');
+      if (modal) modal.classList.remove('hidden');
+    }
+
+    function closeContinuityModal() {
+      const modal = document.getElementById('continuity-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        closeMusicMenu();
+        if (currentChatMode === 'focus') setChatMode('normal');
+        closeCrisisModal();
+        closeContinuityModal();
+      }
+    });
+
+    let toastTimeout = null;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const text = document.getElementById('toast-message');
+      if (!box || !text) return;
+      text.textContent = msg;
+      box.classList.remove('opacity-0', 'translate-y-4');
+      box.classList.add('opacity-100', 'translate-y-0');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        box.classList.remove('opacity-100', 'translate-y-0');
+        box.classList.add('opacity-0', 'translate-y-4');
+      }, 3000);
+    }
+
+    /* -------------------------------------------------------------------------
+     * 6. ARRANQUE RESILIENTE (COMPATIBLE CON VISTA PREVIA Y GOOGLE SITES)
+     * ------------------------------------------------------------------------- */
+    let hbrBootstrapped = false;
+    function bootstrapHbrPage() {
+      if (hbrBootstrapped) return;
+      hbrBootstrapped = true;
+
+      baselineViewportHeight = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+      syncHeaderHeight();
+
+      const mainHeader = document.getElementById('hbr-main-header');
+      if (mainHeader && typeof ResizeObserver !== 'undefined') {
+        const headerObserver = new ResizeObserver(syncHeaderHeight);
+        headerObserver.observe(mainHeader);
+      }
+
+      updateAudioUI();
+      updateBreathControlsUI();
+      syncVisualViewport();
+      initCharacterPointerInteractions();
+      ensureBreathLoopRunning();
+
+      if (window.__difyLoaded && typeof window.hideDifyLoader === 'function') {
+        window.hideDifyLoader();
+      }
+      setTimeout(() => {
+        if (typeof window.hideDifyLoader === 'function') window.hideDifyLoader();
+      }, 3500);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootstrapHbrPage, { once: true });
+    } else {
+      bootstrapHbrPage();
+    }
+
+    window.addEventListener('load', () => {
+      bootstrapHbrPage();
+      syncHeaderHeight();
+      syncVisualViewport();
+    });
+  </script>
+</body>
+</html>
